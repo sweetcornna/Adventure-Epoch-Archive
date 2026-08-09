@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_bosses"
+	group: "1A0000000000AAA1"
+	id: "C400000000000001"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C400000000000101"
+			title: "强敌当前"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:netherite_sword" }
+			subtitle: "为硬仗做准备"
+			description: [
+				"接下来你将面对整合包中最强大的敌人。"
+				""
+				"Better Combat 改进了战斗手感，Epic Knights 与 Simply Swords 提供强力装备。先备齐补给。"
+			]
+			tasks: [{ id: "C400000000000102", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }]
+			rewards: [
+				{ id: "C400000000000103", type: "item", item: { id: "minecraft:cooked_beef", count: 12 } }
+				{ id: "C400000000000104", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C400000000000201"
+			title: "女巫狩猎"
+			x: 2.0d
+			y: -1.0d
+			icon: { id: "minecraft:glass_bottle" }
+			subtitle: "击杀5只女巫"
+			description: [
+				"YUNG's Better Witch Huts 与 Illager Invasion 让女巫与灾厄村民更具威胁。"
+				""
+				"击杀女巫，收集她们掉落的酿造素材。"
+			]
+			dependencies: ["C400000000000101"]
+			tasks: [{ id: "C400000000000202", type: "kill", entity: "minecraft:witch", value: 5L }]
+			rewards: [
+				{ id: "C400000000000203", type: "item", item: { id: "minecraft:redstone", count: 8 } }
+				{ id: "C400000000000204", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C400000000000301"
+			title: "灾厄之战"
+			x: 2.0d
+			y: 1.0d
+			icon: { id: "minecraft:iron_axe" }
+			subtitle: "击杀10只卫道士"
+			description: [
+				"Illager Invasion 增加了多种灾厄单位。"
+				""
+				"击退他们的进攻，保卫你与队友的据点。"
+			]
+			dependencies: ["C400000000000101"]
+			tasks: [{ id: "C400000000000302", type: "kill", entity: "minecraft:vindicator", value: 10L }]
+			rewards: [
+				{ id: "C400000000000303", type: "item", item: { id: "minecraft:emerald", count: 4 } }
+				{ id: "C400000000000304", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C400000000000401"
+			title: "劫掠者首领"
+			x: 4.0d
+			y: 0.0d
+			icon: { id: "minecraft:ominous_banner" }
+			subtitle: "终结一场袭击"
+			description: [
+				"触发并击败一波袭击，获得不祥旗帜作为荣誉。"
+			]
+			dependencies: ["C400000000000201", "C400000000000301"]
+			tasks: [{ id: "C400000000000402", type: "advancement", advancement: "minecraft:adventure/hero_of_the_village", criterion: "" }]
+			rewards: [
+				{ id: "C400000000000403", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }
+				{ id: "C400000000000404", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C400000000000501"
+			title: "海洋深渊"
+			x: 6.0d
+			y: -1.0d
+			icon: { id: "minecraft:prismarine_shard" }
+			subtitle: "挑战海底神殿"
+			description: [
+				"YUNG's Better Ocean Monuments 与 Aquamirae 让海洋充满危险与宝藏。"
+				""
+				"击杀守卫者，收集海晶碎片。"
+			]
+			dependencies: ["C400000000000401"]
+			tasks: [{ id: "C400000000000502", type: "kill", entity: "minecraft:guardian", value: 5L }]
+			rewards: [
+				{ id: "C400000000000503", type: "item", item: { id: "minecraft:cooked_salmon", count: 8 } }
+				{ id: "C400000000000504", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C400000000000601"
+			title: "凋零降临"
+			x: 6.0d
+			y: 1.0d
+			icon: { id: "minecraft:wither_skeleton_skull" }
+			subtitle: "收集凋零骷髅头颅"
+			description: [
+				"前往下界要塞，击杀凋零骷髅收集头颅。"
+				""
+				"三个头颅 + 灵魂沙即可召唤凋零，这是一场硬仗。"
+			]
+			dependencies: ["C400000000000401"]
+			tasks: [{ id: "C400000000000602", type: "item", item: { id: "minecraft:wither_skeleton_skull", count: 3 } }]
+			rewards: [
+				{ id: "C400000000000603", type: "item", item: { id: "minecraft:gold_ingot", count: 8 } }
+				{ id: "C400000000000604", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C400000000000701"
+			title: "讨伐凋零"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:nether_star" }
+			subtitle: "击败凋零之王"
+			description: [
+				"召唤并击败凋零，获得下界之星——信标的核心。"
+				""
+				"建议与队友合力作战，用 /tpa 集结。"
+			]
+			dependencies: ["C400000000000601"]
+			tasks: [{ id: "C400000000000702", type: "kill", entity: "minecraft:wither", value: 1L }]
+			rewards: [
+				{ id: "C400000000000703", type: "item", item: { id: "minecraft:gold_block", count: 4 } }
+				{ id: "C400000000000704", type: "xp", xp: 80 }
+			]
+		}
+		{
+			id: "C400000000000801"
+			title: "通往末地"
+			x: 8.0d
+			y: -1.0d
+			icon: { id: "minecraft:ender_eye" }
+			subtitle: "激活末地传送门"
+			description: [
+				"Nullscape 重塑了末地。"
+				""
+				"用末影之眼定位要塞并激活末地传送门，踏入终焉之地。"
+			]
+			dependencies: ["C400000000000501"]
+			tasks: [{ id: "C400000000000802", type: "dimension", dimension: "minecraft:the_end" }]
+			rewards: [
+				{ id: "C400000000000803", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }
+				{ id: "C400000000000804", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C400000000000901"
+			title: "末影龙"
+			x: 10.0d
+			y: 0.0d
+			icon: { id: "minecraft:dragon_head" }
+			subtitle: "击败末影龙"
+			description: [
+				"摧毁末影水晶，击败末影龙——香草世界的标志性Boss。"
+				""
+				"胜利后，末地的更多区域将向你敞开。"
+			]
+			dependencies: ["C400000000000701", "C400000000000801"]
+			tasks: [{ id: "C400000000000902", type: "advancement", advancement: "minecraft:end/kill_dragon", criterion: "" }]
+			rewards: [
+				{ id: "C400000000000903", type: "item", item: { id: "minecraft:experience_bottle", count: 16 } }
+				{ id: "C400000000000904", type: "xp", xp: 100 }
+			]
+		}
+		{
+			id: "C400000000000A01"
+			title: "屠龙者"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "twilightforest:twilight_portal_miniature_structure" }
+			subtitle: "前往新的维度"
+			description: [
+				"你已击败香草世界的两大Boss。"
+				""
+				"现在，更广阔的维度冒险在等待——暮色森林的常驻黄昏中，藏着完整的Boss与进度链。"
+			]
+			dependencies: ["C400000000000901"]
+			tasks: [{ id: "C400000000000A02", type: "checkmark" }]
+			rewards: [
+				{ id: "C400000000000A03", type: "item", item: { id: "minecraft:diamond_block", count: 1 } }
+				{ id: "C400000000000A04", type: "xp", xp: 80 }
+			]
+		}
+	]
+}

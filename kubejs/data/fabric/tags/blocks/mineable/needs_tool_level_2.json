@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "enlightened_end:bismuth_ore",
+    "enlightened_end:bismuth_sheets",
+    "enlightened_end:bismuth_sheet_stairs",
+    "enlightened_end:bismuth_sheet_slab",
+    "enlightened_end:waxed_bismuth_sheets"
+  ]
+}

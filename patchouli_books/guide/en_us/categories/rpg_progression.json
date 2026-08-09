@@ -1,0 +1,6 @@
+{
+  "name": "属性与装备",
+  "description": "$(#7d3c98)◆ 属性与装备$()$(br)PMMO 成长、Curios 饰品、Relics/Artifacts、Apotheosis 词缀与宝石。$(br2)$(italic)装备需求已关闭：拿到即可用，成长提供增益。$()",
+  "icon": "minecraft:experience_bottle",
+  "sortnum": 2
+}

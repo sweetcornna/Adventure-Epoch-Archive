@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_endgame"
+	group: "1A0000000000AAA1"
+	id: "C700000000000001"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C700000000000101"
+			title: "终极试炼"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:nether_star" }
+			subtitle: "集结队友迎接收尾挑战"
+			description: [
+				"恭喜你走到这里！"
+				""
+				"最后的篇章将考验你与队友的全部实力。备齐顶级装备、药水与补给，用 /tpa 集合所有人。"
+			]
+			tasks: [{ id: "C700000000000102", type: "item", item: { id: "minecraft:golden_apple", count: 4 } }]
+			rewards: [
+				{ id: "C700000000000103", type: "item", item: { id: "minecraft:cooked_beef", count: 16 } }
+				{ id: "C700000000000104", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C700000000000201"
+			title: "海中巨兽"
+			x: 2.0d
+			y: -1.0d
+			icon: { id: "cataclysm:bone_reptile_helmet" }
+			subtitle: "击败利维坦"
+			description: [
+				"L_Ender's Cataclysm 的利维坦盘踞在远洋深处的巨型船骸中。"
+				""
+				"这是一场史诗级的海战，召集队友共同讨伐。"
+			]
+			dependencies: ["C700000000000101"]
+			tasks: [{ id: "C700000000000202", type: "kill", entity: "cataclysm:the_leviathan", value: 1L }]
+			rewards: [
+				{ id: "C700000000000203", type: "item", item: { id: "minecraft:diamond_block", count: 2 } }
+				{ id: "C700000000000204", type: "xp", xp: 120 }
+			]
+		}
+		{
+			id: "C700000000000301"
+			title: "深渊宝藏"
+			x: 2.0d
+			y: 1.0d
+			icon: { id: "minecraft:heart_of_the_sea" }
+			subtitle: "收集海洋之心"
+			description: [
+				"Aquamirae 与海底遗迹中藏有珍稀宝物。"
+				""
+				"收集海洋之心，它能制作潮涌核心，为水下作战提供增益。"
+			]
+			dependencies: ["C700000000000101"]
+			tasks: [{ id: "C700000000000302", type: "item", item: { id: "minecraft:heart_of_the_sea", count: 1 } }]
+			rewards: [
+				{ id: "C700000000000303", type: "item", item: { id: "minecraft:prismarine_crystals", count: 8 } }
+				{ id: "C700000000000304", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C700000000000401"
+			title: "烈焰熔炉"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "minecraft:blaze_powder" }
+			subtitle: "征服下界深处的Boss"
+			description: [
+				"Cataclysm 的伊格尼斯与 Incendium 的下界Boss盘踞在熔岩深处。"
+				""
+				"收集烈焰粉，证明你已踏遍下界的烈焰要塞。"
+			]
+			dependencies: ["C700000000000201"]
+			tasks: [{ id: "C700000000000402", type: "item", item: { id: "minecraft:blaze_powder", count: 8 } }]
+			rewards: [
+				{ id: "C700000000000403", type: "item", item: { id: "minecraft:gold_block", count: 4 } }
+				{ id: "C700000000000404", type: "xp", xp: 80 }
+			]
+		}
+		{
+			id: "C700000000000501"
+			title: "末影守护"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "minecraft:end_crystal" }
+			subtitle: "挑战末地的强敌"
+			description: [
+				"Cataclysm 的末影守卫与 Nullscape 重塑的末地藏有终极挑战。"
+				""
+				"收集末影水晶，准备对末地深处的Boss发起冲击。"
+			]
+			dependencies: ["C700000000000301"]
+			tasks: [{ id: "C700000000000502", type: "item", item: { id: "minecraft:end_crystal", count: 1 } }]
+			rewards: [
+				{ id: "C700000000000503", type: "item", item: { id: "minecraft:experience_bottle", count: 16 } }
+				{ id: "C700000000000504", type: "xp", xp: 80 }
+			]
+		}
+		{
+			id: "C700000000000601"
+			title: "万物归一"
+			x: 6.0d
+			y: 0.0d
+			icon: { id: "minecraft:dragon_egg" }
+			subtitle: "成为传说"
+			description: [
+				"你与队友已踏遍每一处维度，击败无数强敌。"
+				""
+				"收集龙蛋——征服末影龙的终极纪念，作为这段旅程的勋章。"
+			]
+			dependencies: ["C700000000000401", "C700000000000501"]
+			tasks: [{ id: "C700000000000602", type: "item", item: { id: "minecraft:dragon_egg", count: 1 } }]
+			rewards: [
+				{ id: "C700000000000603", type: "item", item: { id: "minecraft:netherite_block", count: 1 } }
+				{ id: "C700000000000604", type: "xp", xp: 150 }
+			]
+		}
+		{
+			id: "C700000000000701"
+			title: "探险纪元·终章"
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:totem_of_undying" }
+			subtitle: "旅程的终点，也是新的起点"
+			description: [
+				"恭喜你与队友完成了探险纪元的全部主线挑战！"
+				""
+				"但世界仍有无数未被踏足的角落——更多维度、更多Boss、更多宝藏在等待。继续靠双脚丈量这片大地吧，冒险永不落幕。"
+			]
+			dependencies: ["C700000000000601"]
+			tasks: [{ id: "C700000000000702", type: "checkmark" }]
+			rewards: [
+				{ id: "C700000000000703", type: "item", item: { id: "minecraft:netherite_block", count: 2 } }
+				{ id: "C700000000000704", type: "xp", xp: 200 }
+			]
+		}
+	]
+}

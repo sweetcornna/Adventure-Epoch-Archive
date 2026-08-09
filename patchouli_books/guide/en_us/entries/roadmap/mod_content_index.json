@@ -1,0 +1,64 @@
+{
+  "name": "整合包内容总览",
+  "icon": "minecraft:filled_map",
+  "category": "patchouli:roadmap",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】整合包系统地图$()$(br2)$(#2e8b57)世界生成$() → $(#4169e1)结构/地牢$() → $(#7d3c98)装备/RPG$() → $(#c0392b)Boss/试炼$()$(br)     ↑                ↓$(br)$(#8a6d3b)生活/补给$() ← $(#2e8b57)性能优化层$() ← $(#4169e1)多人协作$()$(br2)读法：先看你现在卡在哪一层，再翻对应分类。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】内容密度仪表盘$()$(br2)地形群系  █████  高山/洞穴/群系$(br)结构地牢  █████  大型据点/地牢/船队$(br)维度远征  █████  暮色/蓝天/幽暗/蜂巢/深暗$(br)战斗武器  █████  连段/盾战/魂武/法术$(br)生活后勤  ████▒  食物/营地/Create/仓储$(br)性能优化  █████  Voxy/C2ME/Chunky"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)玩家旅程四象限$()$(br2)$(#2e8b57)生存$()：食物、庇护、背包、照明。$(br)$(#4169e1)探索$()：罗盘、地图、结构、维度入口。$(br)$(#7d3c98)成长$()：附魔、词缀、法术、圣物、技能。$(br)$(#c0392b)征服$()：Boss、团队、终末试炼。$(br2)四象限缺一不可：只堆伤害会断粮，只跑图会打不过Boss。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)核心铁律$()$(br2)$(li)无 /home、/back、/spawn、/warp、/rtp。$(li)唯一传送是队友 /tpa + /tpaccept。$(li)死亡不掉落，但路要自己走回去。$(br2)所以本包所有模组内容都服务于一个体验：$(#d4af37)每一次抵达都算数$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)世界与群系$()$(br2)Terralith、Tectonic、Biomes O Plenty、Regions Unexplored、Oh The Biomes We've Gone、Geophilic 等重塑地表。Nature's Compass 用来找群系，但不能传送。新增地貌采样支线会把旅途变成可带回家的收藏。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)结构与地牢$()$(br2)When Dungeons Arise、Dungeon Crawl、Dungeons Plus、Dungeons and Taverns、YUNG 系列、Repurposed Structures、Structory、Towns and Towers、CTOV、Philip's Ruins、Moog's Voyager、The Graveyard、Integrated Dungeons and Structures 等构成“路上总有东西”的探索密度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)维度线$()$(br2)$(#d4af37)暮色森林$()是第五章主轴，按娜迦→巫妖推进。$(br)$(#d4af37)Blue Skies$() 给 Everbright/Everdawn 双维度。$(br)$(#d4af37)Undergarden$() 是地下国度。$(br)$(#d4af37)Bumblezone$() 是蜂巢维度。$(br)$(#d4af37)Deeper and Darker$() 连接深暗彼端。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)维度分工$()$(br2)暮色负责清晰 Boss 链；蓝天负责高空与双界探索；幽暗之地负责立体洞窟和专属矿物；蜂巢负责蜂蜜、蜂蜡、蜂群生态；深暗彼端负责高危潜行。$(br2)它们丰富旅程，但不要求每个玩家一次清完。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)战斗与Boss$()$(br2)Better Combat 是手感核心；Simply Swords、Spartan Weaponry、Epic Knights 与 Marium's Soulslike Weaponry 组成武器谱系。$(br2)Cataclysm、Mowzie's Mobs、Mutant Monsters、Twilight Forest、Aquamirae、Born in Chaos 等提供Boss与精英怪。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)RPG层$()$(br2)Apotheosis/Apothic Attributes 提供词缀、宝石、Boss装备；PMMO 记录技能成长但$(#27ae60)装备需求已关闭$()；Curios、Artifacts、Relics 给饰品与圣物。$(br2)这是一层“越练越强”的增益，不是卡你拿装备的门槛。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)生活与后勤$()$(br2)Farmer's Delight、Croptopia、Aquaculture、Brewin' and Chewin'、Farmer's Respite 让食物成为远征补给。新增远征营地、药剂远征包、战前后勤支线会提醒你：火把、料理、药水和箱子也是装备。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Create 与仓储$()$(br2)Create、Create Crafts & Additions、Create Enchantment Industry、Storage Drawers、Sophisticated Backpacks 负责基地、仓储与自动化。Create 是可选工坊，不是主线硬门槛；小型水车作坊比巨型常驻工厂更适合本包。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)性能层$()$(br2)Radium、ModernFix、FerriteCore、Saturn、ServerCore、BadOptimizations、Embeddium、Oculus、EntityCulling、MemoryLeakFix、Chunky、Voxy 与本包配置共同保证“内容多但不乱卡”。$(br2)Voxy 负责远景，C2ME 负责多核并行区块加载；常去区域建议 Chunky 预生成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)性能红线$()$(br2)不要把 Voxy/C2ME 线程数、渲染距离和模拟距离乱抬；弱显卡不要硬开光影；不要在主基地堆实体、抽屉墙和大型常驻机械。$(br2)卡顿时先用 /spark tps 和 /spark profiler 定位，而不是盲目删内容。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Iron's Spells 'n Spellbooks —— 整合包规则补丁：禁用「传送类」法术
+# 本文件只覆盖这两个法术的 Enabled；其余所有法术/设置由 Forge 在首次加载时
+# 用默认值自动补全（Forge 服务器配置会合并缺省项）。
+#
+# teleport = 朝准星瞬移（坐标级闪现），违反“禁止坐标/地图传送”
+# recall   = 传送回出生点（等同 /home），违反“仅允许玩家间 /tpa”
+# 其它法术（含 angel_wings 短暂滑翔、ascension 升空）属于位移而非传送，予以保留。
+
+[Spells."irons_spellbooks:teleport"]
+	Enabled = false
+
+[Spells."irons_spellbooks:recall"]
+	Enabled = false

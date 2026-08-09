@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "enlightened_end:cracked_purpur",
+    "enlightened_end:purpur_wall",
+    "enlightened_end:cracked_end_stone_bricks",
+    "enlightened_end:end_stone_stairs",
+    "enlightened_end:end_stone_slab",
+    "enlightened_end:end_stone_wall"
+  ]
+}

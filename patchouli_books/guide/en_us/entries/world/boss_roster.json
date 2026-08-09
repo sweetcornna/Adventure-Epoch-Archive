@@ -1,0 +1,68 @@
+{
+  "name": "Boss名录总览",
+  "icon": "minecraft:dragon_head",
+  "category": "patchouli:world",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】Boss危险阶梯$()$(br2)T1 原版精英：女巫/灾厄/远古守卫者$(br)T2 变异怪：Mutant / Champions$(br)T3 维度Boss：暮色/Blue Skies/Undergarden$(br)T4 机制Boss：Mowzie/Aquamirae/Alex$(br)T5 灾变巨兽：Cataclysm$(br)T6 终末试炼：Cataclysm + 魂武Boss车轮战"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】开战前检查$()$(br2)装备  □ 合金/高阶护甲$(br)词缀  □ Apotheosis 词缀+宝石$(br)补给  □ 金苹果/药水/食物/牛奶$(br)地形  □ 战场清理/退路/标点$(br)队伍  □ /tpa 集结/分工$(br2)任一项空着，Boss战就会把它变成代价。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】Boss信息读取法$()$(br2)结构来源 → 查 Explorer's Compass$(br)掉落来源 → 查 JER/JEI$(br)技能前摇 → 先观察一轮$(br)词缀状态 → 看 Jade/光效$(br)撤退路线 → 开战前铺好$(br2)打Boss不是硬拼，是读题。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Boss名录总览$()$(br2)这一节按来源列出本包主要Boss/准Boss/精英Boss。它们有些是任务主线，有些藏在结构、维度或召唤仪式里。$(br2)若找不到，先查 JEI/JER，再用 Explorer's Compass 或对应维度线索定位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)原版与深暗$()$(br2)远古守卫者、凋零、末影龙、监守者。$(br2)凋零/末影龙是第四章硬门槛；监守者不是常规Boss但威胁更高，Deeper and Darker 会把深暗探索变成潜行考验。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)暮色森林$()$(br2)娜迦、巫妖、米诺陶/米诺菇、九头蛇、幻影骑士、暮色恶魂、Alpha雪怪、雪之女王；后续还有巨人矿工、巨魔与城堡链内容。$(br2)暮色Boss有进度锁，按链推进。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cataclysm 灾变之主$()$(br2)下界合金畸体、伊格尼斯、末影守卫、先驱者、利维坦、远古遗骸、Scylla、Maledictus 等。$(br2)这是终局硬仗来源之一：AOE、击飞、召唤、破甲齐全，务必组队。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mowzie's Mobs$()$(br2)铁铸守卫 Ferrous Wroughtnaut、冰霜巨兽 Frostmaw、烈日鸟 Umvuthi、食人花 Foliaath、Naga、Tongbi 雕塑师试炼。$(br2)第八章新增三段机制课：铁铸守卫练背招，Frostmaw 练开阔地站位，Umvuthi 练召唤与弹幕分工。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂武Boss$()$(br2)Night Prowler / Day Stalker、Fallen Icon / Harbinger of Moonlight、The Decaying King、Monarch of Chaos、Returning Knight、Withered Demon、Old Champion's Remains、Frenzied Shade、Frost Giant 等。第八章会点名其中数个。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mutant Monsters$()$(br2)突变僵尸、突变骷髅、突变苦力怕、突变末影人。$(br2)它们不是传统地牢Boss，但血量、技能与压迫感都按Boss处理；打不过先撤，不要在基地门口引爆。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Blue Skies$()$(br2)Summoner、Starlit Crusher、Alchemist、Arachnarch，以及 Gatekeeper 引导的 Everbright / Everdawn 内容。$(br2)高空维度要防坠落，带慢落、方块与滑翔手段。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Alex 系列$()$(br2)Alex's Caves 中的 Luxtructosaurus、Tremorzilla、Hullbreaker、Forsaken、Mine Guardian 等是群系级强敌；Alex's Mobs 还有 Void Worm、Warped Mosco、Farseer、Straddler、Rocky Roller 等危险精英。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)海洋/墓园/幽暗/蜂巢$()$(br2)Aquamirae：Ghost of Captain Cornelia、Mother of the Maze。$(br)The Graveyard：Corrupted Champion、Nameless Hanged、Reaper、Nightmare。$(br)Undergarden：Forgotten Guardian 等。$(br)Bumblezone：Bee Queen / Queen Beehemoth。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)夜间与灾厄精英$()$(br2)Born in Chaos：Lord Pumpkinhead、Lord the Headless、Supreme Bonescaller、Spirit of Chaos、Krampus、Mother Spider、Nightmare Stalker 等。$(br)Illager Invasion：Inquisitor、Invoker、Necromancer、Firecaller 等灾厄精英会把袭击变成小Boss战。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Champions / Scaling Health$()$(br2)这两者会把普通怪升级成带词缀、血量更高、伤害更高的“动态Boss”。$(br2)所以名录之外也要保持警惕：发光、护盾、光环、再生、召唤词缀的怪，按Boss处理。"
+    }
+  ]
+}

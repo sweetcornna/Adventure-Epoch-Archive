@@ -1,0 +1,96 @@
+{
+  "name": "法师之路",
+  "icon": "minecraft:enchanted_book",
+  "category": "patchouli:combat_magic",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜风里，你翻开一本封皮微烫的法术书，指尖触到符文，掌心便腾起冷火与雷光。$(br2)在《探险纪元》这片靠双脚丈量的大陆上，魔法不是捷径，而是另一种力量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Iron's Spells 'n Spellbooks$()（铁魔法书）是本包唯一成体系的魔法系统。$(br2)从此刻起，你要学的不只是放火球，而是让一本法术书成为贴身的第二副武装。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)开篇必读·两道封印$()$(br2)本包已$(bold)禁用$() $(#c0392b)teleport$()（瞬移）与 $(#c0392b)recall$()（回城）。$(br2)即便点了施放也$(bold)不会生效$()，纯属浪费法力与法术槽。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本大陆只有玩家间的 $(#d4af37)/tpa$()（对方 $(#d4af37)/tpaccept$() 接受）能传送，没有法术替你赶路。$(br2)把这两个法术从 build 规划里彻底划掉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一、施法三件套$()$(br2)$(li)$(#d4af37)法力 Mana$()：独立于生命与饥饿的能量条，显示在屏幕一角。每个法术有固定消耗，不足就放不出。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(#d4af37)施法载体$()：法术须刻在法术书、法杖、卷轴上，$(bold)手持$()时才能施放。$(br2)$(li)$(#d4af37)法力恢复$()：自然回涨但有限，靠装备与饰品堆“最大法力”和“回复速度”。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)小贴士$()$(br2)法术还有$(#d4af37)冷却$()与$(#d4af37)施法时间$()。有的瞬发，有的需读条；强力法术常冷却长。$(br2)开战前想好先放哪个、留哪个保命，别一上来清空法力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二、法术学派$()$(br2)铁魔法书按$(#d4af37)学派 School$()分类，各有战斗定位。$(br2)挑 1-2 个主修、配一两个辅助，才是高效路线。具体以游戏内界面和 $(#d4af37)JEI$() 为准。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)火焰 Fire$()：经典输出，火球、烈焰射线，点燃掉血，容错高，$(bold)新手友好$()。$(br2)$(#d4af37)冰霜 Ice$()：控制加输出，减速冻结。打贴脸精英（$(bold)Champions$()、$(bold)Mutant Monsters$()）先控再风筝。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)雷电 Lightning$()：高爆发、范围连锁，清场快但吃法力。$(br2)$(#d4af37)血法 Blood$()：以自身生命换强力效果。$(#c0392b)残血别硬放$()——死亡虽不掉落，被打断旅程同样难受。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)末影 Ender$()：位移与控场见长。$(#c0392b)注意 teleport 已禁用$()，改用其它正常位移法术。$(br2)$(#d4af37)神圣 Holy$()：回血、护盾、增益。$(bold)每个法师都该带一个保命法术$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)自然/唤魔$()等：偏减益控制、召唤随从。$(bold)召唤流$()让仆从扛伤害，纯法/远程尤其受益。$(br2)$(bold)起步建议$()：火加神圣最省心；要控场就火/冰双修；召唤流以召唤为主、神圣为辅。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三、获得第一批法术$()$(br2)$(li)$(bold)先查 JEI$()：搜 spell book、scroll、spell，摸清有哪些载体、法术与来源。这是入门第一步。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)靠探索拿首本书$()：书、卷轴、法杖多藏在$(#d4af37)地牢与结构战利品$()里。$(br2)When Dungeons Arise、Dungeon Crawl、The Lost Cities 等都是好去处。带 $(#d4af37)Explorer's Compass$() 定位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)卷轴与法术书的区别$()$(br2)$(li)$(#d4af37)卷轴$()：通常$(bold)一次性$()，能施放一次或作为“刻录”素材。陌生法术别急着用，留着学进书更划算。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(#d4af37)法术书$()：$(bold)可反复使用$()，容纳多个法术槽，铭刻后手持即可循环施放。$(br2)$(li)通过工作台/卷轴流程把法术写进书或法杖，配方以 $(#d4af37)JEI$() 为准。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)升级法术书$()：有$(#d4af37)容量等级$()，高级书槽更多，随冒险换更大的书，携带“输出+控制+保命”。$(br2)$(#c0392b)易踩的坑$()：关键卷轴别野外随手丢——它可能是学进书的钥匙。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "法术有$(#d4af37)稀有度/强度等级$()，同名高阶更强，优先留给主修。$(br2)$(#c0392b)载体须握在手里$()才能施放，切武器就放不了法——这引出 build 取舍。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)四、三种 Build$()$(br2)$(#d4af37)纯法 Caster$()：常握书/法杖，远程加召唤扛线。主修火/雷，副修神圣加召唤，堆最大法力与回复。$(br2)$(#c0392b)短板$()：法力一空乏力、贴脸怪威胁大，务必带控制拉距离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)近战法师 Spellsword$()：一手砍、一手补法，开战放增益/点燃再贴身砍。$(br2)神圣护盾加火系点燃，配 Simply Swords 等武器。$(bold)PMMO$() 有技能门槛，战斗/锻造要跟上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)混合 Hybrid$()：按敌人调整，远程怪放法风筝，群怪切武器配 $(bold)CutThrough$() 横扫。$(br2)书带“1 输出+1 控制+1 保命”，武器收尾，最灵活但需预判。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)五、喂养法力池 + 要点速记$()$(br2)$(li)$(#d4af37)法师护甲/Relics/Apotheosis$()堆最大法力、回复与法术强度，查 JEI 凑套。$(br2)$(#c0392b)PMMO 灵敏与游泳经验已设为 0$()，永远 1 级，别靠跑跳游泳练。$(br2)$(li)书里永留$(bold)主修输出+神圣保命$()，留一口保命法力。愿你的法力长明。"
+    }
+  ]
+}

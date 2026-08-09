@@ -1,0 +1,48 @@
+{
+  "name": "终末试炼",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:world",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】终末试炼路线图$()$(br2)终末回响$(br)  ↓$(br)魂武初鸣$(br)  ├→ 伊格尼斯 → 下界合金畸体$(br)  ├→ 暮色巫妖 → 突变僵尸$(br)  └→ 铁铸守卫 → Frostmaw → Umvuthi（可选）$(br)混沌君主 → 陨落之像 → 腐朽之王$(br)  ↓$(br)末影守卫 → 终末达成"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】终末队伍分工$()$(br2)盾战：拉仇恨 / 挡线 / 救队友$(br)魂武：抓硬直 / 打爆发$(br)法师：控场 / 神圣治疗 / 远程输出$(br)游侠：清小怪 / 点Boss弱点$(br)后勤：铺战场 / 补给 / 复活后接应$(br2)一个人能赢，队伍会更稳。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)终末试炼$()$(br2)第八章不是“必须通关”的主线，而是给完成七章后的队伍准备的Boss车轮战。它把现有终局Boss与新增魂武召唤Boss串成一条挑战链。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)推荐战力$()$(br2)下界合金装 + 高阶附魔 + Apotheosis 史诗词缀/宝石 + 一件以上 Relic/Artifacts + 魂系武器。$(br2)这只是建议，不是硬门槛；PMMO 装备需求仍关闭。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)路线$()$(br2)入门：击杀入侵的湮没者熟悉魂武。$(br)中段：伊格尼斯、下界合金畸体、暮色巫妖、突变僵尸。$(br)终段：混沌君主、陨落之像、腐朽之王、末影守卫。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)召唤与安全$()$(br2)魂武Boss多通过黑石基座/旧月祭坛召唤。先在远离基地的开阔地建立战场，放箱子、床、补给，标记坐标。$(br2)本包已关闭魂武Boss破方块，避免把基地拆烂。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)/tpa 的正确用法$()$(br2)开战前全员步行或骑乘到前哨；掉队可 /tpa 集结。$(br2)死亡不掉落，但阵亡后路要自己走回去，队友能否把你 /tpa 回战场就是团队协作的一部分。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)奖励观$()$(br2)第八章任务只给原版物资与经验，真正的奖励来自Boss掉落、魂武材料、Apotheosis 词缀装与你们终于打赢的战斗记忆。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)新增机制Boss支线$()$(br2)第八章现在加入 Mowzie's Mobs 旁线：铁铸守卫 → Frostmaw → Umvuthi。它不锁终末达成，但会检验背招、控场、补给与团队分工。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)怎么打$()$(br2)铁铸守卫抓背后硬直；Frostmaw 带抗性与远程手段，别贪刀；Umvuthi 注意召唤与弹幕节奏。把它们当机制课，不是数值木桩。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "replace": true,
+  "values": [
+    "enlightened_end:malachite_ore",
+    "enlightened_end:chiseled_malachite",
+    "enlightened_end:malachite_block",
+    "enlightened_end:malachite_stairs",
+    "enlightened_end:malachite_slab",
+    "enlightened_end:malachite_wall",
+    "enlightened_end:cracked_malachite_bricks",
+    "enlightened_end:malachite_bricks",
+    "enlightened_end:malachite_brick_stairs",
+    "enlightened_end:malachite_brick_slab",
+    "enlightened_end:malachite_brick_wall",
+    "enlightened_end:cracked_malachite_tiles",
+    "enlightened_end:malachite_tiles",
+    "enlightened_end:malachite_tile_stairs",
+    "enlightened_end:malachite_tile_slab",
+    "enlightened_end:malachite_tile_wall",
+    "enlightened_end:raw_bismuth_block"
+  ]
+}

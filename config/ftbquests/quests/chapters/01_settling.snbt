@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_settling"
+	group: "1A0000000000AAA1"
+	id: "C100000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C100000000000101"
+			title: "苏醒于荒野"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:oak_log" }
+			subtitle: "万事开头难，先砍下第一棵树"
+			description: [
+				"欢迎来到探险纪元！"
+				""
+				"这是一段为期约一周的全新探索之旅。本规则包不掉落物品死亡惩罚，但禁止任何快速旅行——没有地图、坐标、家或传送锚点，只能靠双脚与队友间的 /tpa 互相支援。"
+				""
+				"先收集一些木头，迈出生存的第一步。"
+			]
+			tasks: [{
+				id: "C100000000000102"
+				type: "item"
+				item: { id: "minecraft:oak_log", count: 8 }
+			}]
+			rewards: [
+				{ id: "C100000000000103", type: "item", item: { id: "minecraft:bread", count: 6 } }
+				{ id: "C100000000000104", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C100000000000201"
+			title: "石器时代"
+			x: 2.0d
+			y: 0.0d
+			icon: { id: "minecraft:stone_pickaxe" }
+			subtitle: "升级你的工具"
+			description: [
+				"用木镐挖掘圆石，制作一套石质工具。"
+				""
+				"更好的工具意味着更快的资源采集，为远行做准备。"
+			]
+			dependencies: ["C100000000000101"]
+			tasks: [
+				{ id: "C100000000000202", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 } }
+				{ id: "C100000000000203", type: "item", item: { id: "minecraft:stone_axe", count: 1 } }
+			]
+			rewards: [
+				{ id: "C100000000000204", type: "item", item: { id: "minecraft:torch", count: 16 } }
+				{ id: "C100000000000205", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C100000000000301"
+			title: "炉火生辉"
+			x: 4.0d
+			y: 0.0d
+			icon: { id: "minecraft:furnace" }
+			subtitle: "建造一座熔炉"
+			description: [
+				"熔炉是冶炼金属与烧制食物的核心设施。"
+			]
+			dependencies: ["C100000000000201"]
+			tasks: [{ id: "C100000000000302", type: "item", item: { id: "minecraft:furnace", count: 1 } }]
+			rewards: [
+				{ id: "C100000000000303", type: "item", item: { id: "minecraft:coal", count: 8 } }
+				{ id: "C100000000000304", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C100000000000401"
+			title: "铁器入门"
+			x: 6.0d
+			y: 0.0d
+			icon: { id: "minecraft:iron_ingot" }
+			subtitle: "冶炼第一块铁锭"
+			description: [
+				"深入地下寻找铁矿，冶炼成铁锭。"
+				""
+				"铁是制作护甲、武器与众多机械的基础。"
+			]
+			dependencies: ["C100000000000301"]
+			tasks: [{ id: "C100000000000402", type: "item", item: { id: "minecraft:iron_ingot", count: 5 } }]
+			rewards: [
+				{ id: "C100000000000403", type: "item", item: { id: "minecraft:iron_ingot", count: 3 } }
+				{ id: "C100000000000404", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C100000000000501"
+			title: "披甲上阵"
+			x: 8.0d
+			y: 0.0d
+			icon: { id: "minecraft:iron_chestplate" }
+			subtitle: "打造一套铁甲"
+			description: [
+				"制作铁胸甲与铁头盔，让你在野外更有底气。"
+			]
+			dependencies: ["C100000000000401"]
+			tasks: [
+				{ id: "C100000000000502", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 } }
+				{ id: "C100000000000503", type: "item", item: { id: "minecraft:iron_helmet", count: 1 } }
+			]
+			rewards: [
+				{ id: "C100000000000504", type: "item", item: { id: "minecraft:cooked_beef", count: 6 } }
+				{ id: "C100000000000505", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C100000000000601"
+			title: "利刃在手"
+			x: 6.0d
+			y: 2.0d
+			icon: { id: "minecraft:iron_sword" }
+			subtitle: "锻造一把武器"
+			description: [
+				"一把趁手的剑能在夜晚救你一命。"
+				""
+				"本整合包加入了 Simply Swords 与 Spartan Weaponry，后续你将获得更多样的武器选择。"
+			]
+			dependencies: ["C100000000000401"]
+			tasks: [{ id: "C100000000000602", type: "item", item: { id: "minecraft:iron_sword", count: 1 } }]
+			rewards: [
+				{ id: "C100000000000603", type: "item", item: { id: "minecraft:arrow", count: 16 } }
+				{ id: "C100000000000604", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C100000000000701"
+			title: "丰收料理"
+			x: 8.0d
+			y: 2.0d
+			icon: { id: "farmersdelight:cooking_pot" }
+			subtitle: "烹饪一顿好饭"
+			description: [
+				"Farmer's Delight 让食物变得丰富多彩。"
+				""
+				"制作一口炖锅，开启你的料理之路。"
+			]
+			dependencies: ["C100000000000501"]
+			tasks: [{ id: "C100000000000702", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }]
+			rewards: [
+				{ id: "C100000000000703", type: "item", item: { id: "farmersdelight:cooked_rice", count: 4 } }
+				{ id: "C100000000000704", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C100000000000801"
+			title: "行囊准备"
+			x: 10.0d
+			y: 1.0d
+			icon: { id: "sophisticatedbackpacks:backpack" }
+			subtitle: "制作一个背包"
+			description: [
+				"探险需要充足的储物空间。"
+				""
+				"Sophisticated Backpacks 提供可升级的背包系统，是远行的好伙伴。"
+			]
+			dependencies: ["C100000000000601", "C100000000000701"]
+			tasks: [{ id: "C100000000000802", type: "item", item: { id: "sophisticatedbackpacks:backpack", count: 1 } }]
+			rewards: [
+				{ id: "C100000000000803", type: "item", item: { id: "minecraft:leather", count: 6 } }
+				{ id: "C100000000000804", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C100000000000901"
+			title: "整装待发"
+			x: 12.0d
+			y: 1.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:filled_map" }
+			subtitle: "准备启程探索"
+			description: [
+				"你已经在荒野中站稳脚跟。"
+				""
+				"备好食物、火把与武器，下一步是踏入广阔的世界，寻找各式群系与结构。记住：靠双脚丈量大地。"
+			]
+			dependencies: ["C100000000000801"]
+			tasks: [{ id: "C100000000000902", type: "checkmark" }]
+			rewards: [
+				{ id: "C100000000000903", type: "item", item: { id: "minecraft:golden_apple", count: 1 } }
+				{ id: "C100000000000904", type: "xp", xp: 40 }
+			]
+		}
+	]
+}

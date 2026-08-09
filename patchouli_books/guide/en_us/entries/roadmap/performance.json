@@ -1,0 +1,100 @@
+{
+  "name": "设置与画质",
+  "icon": "minecraft:redstone_torch",
+  "category": "patchouli:roadmap",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜里你扎营山脊，远山糊成马赛克，连篝火都在抽搐。$(br2)把营盘的$(#d4af37)灯火$()调对，是出发前最划算的投资。下面按$(bold)先治本、后调细$()的顺序来。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第一件事：切到独显$()$(br2)这是收益最高的一步，比折腾任何包内配置都管用。$(br2)日志暴露过：默认抓了$(#c0392b)核显 610M（512MB）$()去跑，而非你的 $(#d4af37)RTX 5070 Ti Laptop$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)怎么做（Win11）$()$(br)$(li)设置 → 系统 → 显示 → 显示卡/图形设置。$(li)添加桌面应用，浏览到 $(#d4af37)javaw.exe$()（启动器的 JRE 目录，形如 .../runtime/.../bin/javaw.exe）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)给它指定$(bold)高性能 / NVIDIA 独显$()，保存。$(li)完全重启，进世界后在调试信息确认渲染用 RTX 而非 610M。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)易踩的坑$()$(br)$(li)别选成 $(#c0392b)java.exe$()，Minecraft 用 $(#d4af37)javaw.exe$()。$(li)路径找不到，就用任务管理器看哪个 javaw 进程占着，顺藤摸瓜。$(li)切完帧数仍低，再看下面的渲染与光影。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第二件事：核对启动环境$()$(br2)$(li)$(#d4af37)Forge 必须 47.4.0+$()。Presence Footsteps、Biomes We've Gone、Just Enough Breeding、Iron's Spells 都要 ≥47.4.0，低了报错或缺失。Create 6.0.8 只需 ≥47.1.3。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(#d4af37)Java 17+$()（用 21 也没问题），低于 17 启动不了。$(li)内存 $(#d4af37)-Xmx8G$() 起步，232 个模组下限就是 8G，富裕可给到 $(#d4af37)-Xmx10G$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)不要日常设到 8G 以下$()——内存不够会频繁 GC 卡顿甚至崩档。$(br2)垃圾回收用默认 $(bold)G1GC$() 即可，别换其它收集器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)小贴士$()$(br2)内存不是越大越好，$(#d4af37)8~10G$() 是本包甜区；给到 16G 反而可能拉长单次 GC 停顿。$(br2)先用 8G，卡再往 10G 加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第三件事：渲染与模拟距离$()$(br2)切好独显、环境达标后，再调看多远、算多远。性能向默认值：$(br)$(li)渲染距离 $(#d4af37)12 区块$()$(li)模拟距离 $(#d4af37)4 区块$()$(li)实体距离缩放 $(#d4af37)0.65$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)大坑$()：重新导入/更新整合包会覆盖 options.txt 里这三项视频设置，打回默认。$(br2)每次更新后进$(bold)选项 → 视频设置$()复核这三项。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)怎么权衡$()$(br)$(li)掉帧、画面不流畅 → 调低$(bold)渲染距离$()（12→10→8）。$(li)怪物/机器反应迟钝、加载慢 → 先查服务端 TPS；默认已把模拟距离压到 4。$(li)实体多发卡 → 当前是 0.65，弱机可降到 0.5。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第四件事：Voxy 远景与多核区块加载$()$(br2)本包已切换到 $(#d4af37)Voxy$()，用缓存式远景配合 Embeddium/Oculus，让你看到更远的山脊、城市轮廓、维度入口和地牢剪影。$(br2)本包无坐标传送，看得远=走得准。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Voxy 当前 section_render_distance=16、service_threads=8，启用世界缓存和优先级细分。$(li)C2ME 保留多核加载与异步 IO：globalExecutorParallelism=8、maxConcurrentChunkLoads=8、chunkStreamVersion=3、async=true；关闭 threadedWorldGen.enabled 来避免 Spartan/大型结构生成的并发崩溃。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)首次进入完全未生成的新区域仍可能有 TPS 尖峰，这是复杂世界生成本身的成本。$(li)本包已将安全新地形跑图边界调到约 5 blocks/s；想让常去区域真正顺滑，空闲时用 Chunky 预生成。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chunky 命令模板$()$(br)站在常去区域中心附近，依次输入：$(br)$(li)/chunky world minecraft:overworld$(li)/chunky center <x> <z>$(li)/chunky radius 512$(li)/chunky start$(br2)512 适合小基地，1000 适合常驻活动圈；生成时别同时高速跑图。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第五件事：光影开关$()$(br2)丑话在前：本包默认开启 $(#d4af37)BSL 光影$()（enableShaders=true），按高性能独显机器的观感优先方案配置。$(br2)务必先切独显；弱显卡进世界后先关光影。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)开启方式（任选其一）$()$(br)$(li)游戏内：选项 → 视频设置 → 着色器，选中光影包点 $(#d4af37)Apply$()。$(li)或把配置 enableShaders 改为 $(#d4af37)true$()。$(br2)以下光影均已随包打包，无需另外下载。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)内置光影怎么选$()$(br)$(li)$(#d4af37)BSL$()（默认）：更省性能且观感稳定。$(li)$(#d4af37)Complementary Reimagined$()：想换风格时可选。$(li)$(#d4af37)Complementary Unbound$()：更真实。$(li)$(#d4af37)Photon$()：高画质，需独显够强。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "光影由 $(bold)Oculus$() 加载（OptiFine 风格），默认值 maxShadowRenderDistance=16、colorSpace=SRGB，优先兼顾观感、帧率和 TPS。$(br2)$(bold)已知小瑕疵$()：Voxy+Oculus 同开时，远近景交界偶尔可能有轻微接缝或光照差异，不影响机制。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)弱机怎么调：减负套餐$()$(br2)$(bold)1. Smooth Boot 线程数$()——弱机最该注意。$(br)smoothboot.json 默认 threadCount.main=$(#d4af37)6$()，这是更通用的安全值，优先保证渲染线程与集成服务器不被抢占。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)不要盲目拉高线程数！$()高端 16 核/32 线程机器可手动把 main 调到 10~12；弱 CPU 仍建议 $(#d4af37)物理核心数 − 2$()。6 核设 4，8 核设 6，给系统和渲染留余量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)2. 关光影$()：弱机别开，留到换机器，Voxy 远景可保留。$(br)$(bold)3. 砍距离$()：默认是渲染 12、模拟 4、实体 0.65；弱机优先关光影，再考虑渲染 12→10→8、实体 0.65→0.5。$(br)$(bold)4. 内存别低于 8G$()：底线，GC 卡顿比渲染卡顿更伤体验。"
+    }
+  ]
+}

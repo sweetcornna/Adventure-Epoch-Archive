@@ -1,0 +1,100 @@
+{
+  "name": "筑造之艺",
+  "icon": "minecraft:bricks",
+  "category": "patchouli:life",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)筑造之艺$()$(br2)夜风又起，你背靠泥墙。是时候让落脚点从$(#c0392b)今晚不死$()，变成$(#d4af37)我想回来的地方$()了。本节谈怎么把它建成一座你愿留名的城。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)提醒$()：本包没有家、传送锚、坐标传送。唯一传送是队友间的 /tpa（对方 /tpaccept 接受）。所以基地建在哪是一个真问题，本节末尾会谈选址。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一、Create 是可选的深坑$()$(br2)本包装了 $(#d4af37)Create 6.x$() 及三个扩展：附魔工业、Crafts & Additions、Steam 'n' Rails。$(br2)$(#d4af37)Create 是可选的，不是必修的$()。一台机器不造也能打穿主线。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "入坑可能吃掉几十小时。诚实问自己：$(bold)想冒险，还是想造机器？$()两者都好，但别让齿轮拖住脚步，除非你真的爱它。$(br2)$(bold)入门：先转起来$()$(br)一切围绕$(#d4af37)旋转力$()。记住：有动力源、把转速传出去、让应力够用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第1步 造动力源$()$(br)$(li)$(#d4af37)水车$()：放流水边自转，安静零燃料，起步首选。$(br)$(li)$(#d4af37)风车$()：帆拼轮盘接风车轴承，扳手激活。帆越多力越大，但要露天。蒸汽是中后期的事，起步别碰。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第2步 备好钥匙——扳手$()$(br)旋转方向、激活轴承、拆装都靠它。一进 Create 先做扳手。$(br2)$(bold)第3步 把转速传出去$()$(br)用$(#d4af37)轴$()延长，用$(#d4af37)齿轮$()改方向与转速比。传动带用扳手在两轴间右键拉出，能平移动力也能运货。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第4步 盯住应力$()$(br)先挂上$(#d4af37)应力计$()和$(#d4af37)转速计$()当仪表。机器不转，八成是应力超了或转速不够。$(br)新手最常崩在：机器太多，水车带不动。解法：加动力源或减负载。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)第5步 第一台有用的机器$()$(br)$(li)$(#d4af37)粉碎轮$()：矿石翻倍、圆石磨砂砾。$(br)$(li)漏斗+箱子简单分拣。$(br)$(li)$(#d4af37)风扇加工$()：吹火=熔炼、吹水=洗涤，比烧炉省燃料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)易踩的坑$()$(br)$(li)别背配方表，优先用 $(#d4af37)Ponder$()：动画演示方块用法，学 Create 最快。$(br)$(li)方向反了用扳手转。$(br)$(li)别把第一座工厂建在主基地正中，留独立空地当作坊。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二、装饰建材：把盒子变建筑$()$(br)缺的不是材料，是先知道你有什么。$(br)$(#d4af37)Macaw's (MCW)$() 是最齐全的建筑构件库，覆盖房子每个部位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)门 & 窗$()：几十种款式，窗让墙透气。$(br)$(li)$(bold)屋顶$()：$(#d4af37)最该优先学$()。原版没斜屋顶，房子九成靠它撑场面。$(br)$(li)$(bold)栏杆围墙 & 桥$()：院子、阳台、跨溪的桥。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)灯具$()：发光方块=防怪刷新。$(br)$(li)$(bold)铺路$()：踩出像样的路。$(br)$(li)$(bold)家具/楼梯/活板门/画$()：补齐细节。$(br2)$(bold)建议$()：第一栋房只要$(#d4af37)屋顶+窗+门+灯$()四件套，就能甩开石头盒子一条街。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)质感与细节$()$(br)$(li)$(#d4af37)Chipped$()：同一方块的海量外观变体。做出工作台，放入基础块挑选皮肤——让墙不单调最省力。$(br)$(li)$(#d4af37)FramedBlocks$()：先放空框架再右键贴材质，做出原版没有的斜切角。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(#d4af37)Handcrafted$()：椅桌橱柜等陈设，让室内有人住过。$(br2)还有 Another Furniture、Decorative Blocks、Twigs、Create Deco、Supplementaries、Quark 补充。$(br)$(bold)小贴士$()：把 $(#d4af37)JEI$() 当建材目录，多搜一搜。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三、营地到基地的升级$()$(br2)$(bold)层级0 今夜营地$()$(br)目标：活过这一夜。2×2 土石屋封顶留门，插火把或挂灯。用 $(#d4af37)Comforts 睡袋$()过夜——$(#c0392b)睡袋不重置出生点$()，临时过夜永远用睡袋。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)层级1 前哨站$()$(br)值得反复出入的地点，升级成照明充足的小屋（引入屋顶+窗），加箱子或 $(#d4af37)Storage Drawers$()。想设重生点才睡床（$(#c0392b)睡床重置出生点$()）。留平整空地供队友 /tpa 集合。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)层级2 主基地$()$(br)选你真心喜欢的地方建成家。配齐仓储区、生活区（附魔/铁砧/料理锅/钓鱼）、农牧区，Create 作坊可选独立成区。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)选址思路$()（很重要）$(br)因为$(#c0392b)没有快速旅行$()：$(br)$(li)建在$(#d4af37)主线动线$()枢纽，而非守着出生点。$(br)$(li)$(#d4af37)靠水$()：水车动力+钓鱼+护城河。$(br)$(li)地标醒目，靠 $(#d4af37)Xaero 地图$()标记导航（不能点击传送）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)四、铁律：照明与防御$()$(br2)本包有 $(#c0392b)Scaling Health$() 和 $(#c0392b)Champions$()，夜里漏进词缀精英怪很难受。$(br2)$(bold)照明$()：铺满光照怪就刷不出。用 Macaw's 路灯沿小径铺一排，回家路就安全了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "室内用 Supplementaries 灯笼藏天花板。$(#d4af37)RyoamicLights$() 动态光源跟你走，巡逻实用，但$(#c0392b)不能替代固定照明$()。$(br2)$(bold)防御$()$(br)$(li)$(bold)封顶$()：防蜘蛛爬墙、幻翼（$(#c0392b)doInsomnia$() 开着）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(#d4af37)护城河/落差$()：两格宽水沟挡地面怪，用 Macaw's 桥可控进出。$(br)$(li)$(bold)栅栏围墙$()围院子，划地领又挡怪。$(br)$(li)$(#d4af37)Guard Villagers$()：收留村民可雇守卫看家。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)五、要点速记$()$(br)$(li)路上带睡袋与火把，不睡床。$(br)$(li)选址：动线枢纽、靠水、地标醒目，Xaero 标记。$(br)$(li)先封闭照明，后立 $(#d4af37)屋顶+窗+门+灯$()四件套。$(br)$(li)质感：Chipped 换皮、FramedBlocks 补几何、家具摆满。$(br)$(li)分区：仓储、生活、农牧。愿你炉火常燃，屋顶不漏雨。$(#d4af37)这一砖一瓦都该是你的。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)任务线提示$()$(br2)第六章现在有 Create 支线：$(#d4af37)齿轮初鸣$()要求水车、传动轴与齿轮；$(#d4af37)自动加工台$()要求机械压机、置物台与搅拌器。$(br2)这是长期建设目标，不会阻止你继续冒险。性能上优先小型独立作坊，别把巨型常驻机械链堆在主基地中心。"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "武器谱系总览",
+  "icon": "minecraft:netherite_sword",
+  "category": "patchouli:combat_magic",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】武器定位矩阵$()$(br2)        $(#2e8b57)稳健$()        $(#c0392b)爆发$()$(br)$(#4169e1)远程$()  弓/法术      枪械/雷法$(br)$(#4169e1)近战$()  盾战/长柄    魂武/独特剑$(br2)选武器先问：我要站稳、控距、清群，还是打Boss爆发？"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】四阶段换装线$()$(br2)木/石/铁 → 原版剑斧 + 盾$(br)钻石期 → Spartan 长柄 / Simply Swords$(br)合金期 → Epic Knights 重甲盾战 + Apotheosis$(br)终末期 → 魂系武器 + Relics + 宝石词缀$(br2)不要频繁换主手流派：练熟一条，再带副武器补短板。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(#d4af37)【可视化】Build速查$()$(br2)清尸潮：横扫剑 + CutThrough$(br)打精英：盾 + 重兵 + 生命偷取$(br)打Boss：魂武/独特武器 + 药水$(br)打远程：盾推进 / 投掷 / 法术$(br)探索：长柄先手 + 弓/法术补刀"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)武器谱系总览$()$(br2)本包武器不是“数值越高越好”，而是$(#d4af37)手感、范围、硬直、词缀、主动技$()共同决定强度。Better Combat 让武器真的有招式；Apotheosis 让同一把武器因词缀宝石产生分支。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)原版 / CutThrough$()$(br2)剑、斧、弓、弩仍是最稳的前期主力。CutThrough 让命中更少被队友/杂物挡住，清尸潮更舒服。$(br2)铁→钻石→下界合金这条线永远可靠，也最适合吃 Apotheosis 词缀。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Spartan Weaponry$()$(br2)长矛、长戟、长柄斧、战锤、标枪、飞刀、回旋类投掷武器等，核心是$(#d4af37)距离与功能性$()。长柄适合先手控距离；投掷武器适合点远程怪、补刀、拉怪。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Epic Knights$()$(br2)提供历史风格长剑、战斧、钉头锤、长柄武器、巨盾与重甲。$(br2)它的定位是$(#d4af37)重甲盾战$()：主手慢重兵，副手大盾，接一打一，稳扎稳打打精英和Boss。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Simply Swords$()$(br2)奇幻近战武器主力：长剑、双手剑、双刃/镰/战刃等基础谱系，加上大量独特武器与符文特效。$(br2)适合作为中期到后期主手，配暴击、吸血、破甲类词缀会显著变强。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂系武器 · 入门组$()$(br2)Marium's Soulslike Weaponry 新增 Bloodthirster、Bluemoon Greatsword/Shortsword、Comet Spear、Darkin Blade、Dawnbreaker、Dragonslayer Swordspear、Dragon Staff、Draugr、Galeforce、Rageblade、Lich Bane 等。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂系武器 · 传说组$()$(br2)Moonlight Greatsword/Shortsword、Nightfall、Soul Reaper、Whirligig Sawblade、Withered Wabbajack、Leviathan Axe、Skofnung、Mjölnir、Sword of Freyr、Sting、Featherlight、Crucible Sword、Darkin Scythe。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂系武器 · 终末组$()$(br2)Draupnir Spear、Holy Moonlight Sword/Greatsword、Master Sword、Frostmourne、Night's Edge、Empowered Dawnbreaker、Kraken Slayer Bow/Crossbow、Darkmoon Longbow、Kirkhammer、Ludwig's Holy Blade、Moonveil、Simon's Bowblade。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂系武器 · 奇物/枪械$()$(br2)Dragonbane、Supernova、Mehrunes Razor、Tonitrus、Bloodlust、Hunter Pistol、Hunter Blunderbuss、Gatling Gun、Hunter Cannon 等。$(br2)枪械依赖 projectile_damage 属性；本包已加入精确版本依赖，和 Better Combat 共存。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)法术武器$()$(br2)Iron's Spells 的法术书、法杖、卷轴是“第二副武装”。瞬移/回城被封印，但火、冰、雷、神圣、召唤等学派仍可作为远程输出、控场、保命。Spellsword 流派可先上增益再切近战。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Boss掉落武器$()$(br2)Cataclysm、Mowzie's、Twilight Forest、Aquamirae 等Boss与结构会给独特装备/材料。不要只看基础攻击力：主动技、范围、攻击速度、词缀槽、宝石孔、法术/圣物联动都可能让一件武器翻身。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)选型建议$()$(br2)前期原版/Spartan；中期 Simply Swords 或 Epic Knights；后期魂系武器 + Apotheosis 词缀宝石；打Boss带一件远程或法术副手。$(br2)PMMO 需求已关闭：拿到即可用，技能只提供增益。"
+    }
+  ]
+}

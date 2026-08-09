@@ -1,0 +1,6 @@
+{
+  "name": "战斗与魔法",
+  "description": "$(#c0392b)◆ 战斗与魔法$()$(br)Better Combat 连段、武器定位矩阵、魂系武器、Iron's 法术书。$(br2)$(italic)瞬移/回城已禁用，力量来自招式与准备。$()",
+  "icon": "minecraft:iron_sword",
+  "sortnum": 1
+}

@@ -1,0 +1,96 @@
+{
+  "name": "刀光剑影",
+  "icon": "minecraft:iron_sword",
+  "category": "patchouli:combat_magic",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜风掠过你肩头的旧伤，远处篝火映出敌人的轮廓。$(br2)在$(#d4af37)《探险纪元》$()里，$(bold)刀光剑影$()不是按住左键的机械重复，而是一门用方向、节奏与器械去研习的技艺。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)先驯服你的双手$()$(br2)本包用 $(#d4af37)Better Combat$() 把原版“点一下挥一刀”改写成了$(bold)方向连段$()。$(br)不必背键位，但几条规律会救命。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)连段有节奏$()：连击按武器招式序列依次挥出，每击判定范围与角度都不同。$(br)$(li)别狂点鼠标——$(bold)跟着收招节奏点下一下$()。空挥会打乱连段，留下破绽。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)移动方向影响出招$()：挥击朝你面对/移动的方向展开。$(br)$(li)打群杂兵用横扫一刀扫一排；打单个精英要正对它、贴进真正的攻击弧线，别站在判定边缘空挥。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)每把武器手感不同$()：轻剑快而连段短，长柄重兵慢但范围大、单击高。$(br)$(li)换新武器，$(bold)先在安全杂兵身上把连段打顺$()，再带去打硬仗。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)姿态硬直$()：部分重武器收招后短暂停顿，这段时间有硬直。$(br)$(li)别在硬直里贪刀，学会一击后立刻后撤一步——$(bold)打了就走$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)小贴士$()$(br2)把攻击距离/弧线当成实打实的几何。$(br)长武器真能够得更远——长矛能在僵尸够到你之前先捅它，这就是你的$(bold)安全边际$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)武器流派：挑一条主线$()$(br2)本包武器极多，贪多只会背包乱、技能杂。$(br)建议$(bold)先认准一条主战流派$()，再带一两件副武器应付特殊场合。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)长柄与投掷·Spartan Weaponry$()$(br2)$(li)$(bold)长矛/长戟$()：距离是灵魂，配方向突刺可先手命中。$(br)$(li)$(bold)战斧$()：伤害高、挥速慢，配重甲站桩用。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)投掷武器$()(飞刀/投矛/回旋)：开战先手骚扰、点远处弓手、给逃敌补刀。$(br)$(li)随身带一叠飞刀，注意捡回或备足，别打到一半空手。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)放心练$()：本包 $(#d4af37)PMMO$() 已$(bold)关闭所有等级门槛$()，武器与装备$(#27ae60)拿到即可用$()，不必先满足技能等级。$(br)PMMO 只提供$(bold)增益$()：对应技能越高，伤害/效率越强。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)奇幻特效·Simply Swords$()$(br2)$(bold)带主动技能/特效$()的奇幻武器(横扫波、范围打击)，一件武器自带一招，适合作为主力练成后的$(bold)升级目标$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)拿到后先看物品提示($(#d4af37)Legendary Tooltips$() 会强化呈现)，搞清特效是被动还是需满足条件。$(br)$(li)配 $(#d4af37)Apotheosis$() 词缀宝石(暴击/生命偷取)能脱胎换骨——$(bold)好武器要配好词缀，别裸奔$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)重甲与盾·Epic Knights$()$(br2)本包$(bold)重甲站桩流$()的核心装备来源。$(br)$(li)$(bold)板甲$()：防御厚，能在 Scaling Health / Champions 中后期顶住正面伤害，但较重，适合重甲站桩流。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)盾牌$()：这一流派的命门。$(bold)主手重兵、副手大盾，一格一打$()，是打精英与 Boss 的稳健节奏。$(br)$(li)定位：厚血厚甲换“站着慢磨”。$(#c0392b)别穿全套板甲去追逃敌$()，追不上又费体力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)原版武器也别小看$()$(br2)$(li)$(bold)斧$()：高单击配重击，适合破盾型/高血杂怪。$(br)$(li)$(bold)剑$()：横扫配 $(#d4af37)CutThrough$() 穿透，对付成群亡灵尸潮特别舒服。前期一把好斧或好剑就够走很远。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)格挡与盾：把挨打变成接打$()$(br2)$(li)$(bold)举盾$()：副手持盾按使用键(默认右键)举盾，挡正面近战与多数投射物。$(br)$(li)面对弓手、吹箭、苦力怕，$(bold)先举盾再决定下一步$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)盾不是无敌$()：只挡正面。被包围时挡不住背侧，靠走位让敌人集中到正面，或退到墙角狭路。$(br)$(li)$(#c0392b)斧能破盾$()：敌方持斧精英(Mutant、Illager Invasion)会破你的盾，遇上别傻举，该躲就躲。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)接一打一$()：举盾吃它一击 → 落地放盾反手一刀 → 再举盾。$(br)这种呼吸感，是 $(#d4af37)Epic Knights$() 流派打 Boss 的基本功。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)看人下菜：选不同的刀$()$(br2)$(li)$(bold)贴脸即爆/即抓$()(苦力怕、Cave Dweller、雾中潜行者)：长柄保持距离先手，或投掷点掉。$(br)$(li)$(bold)成群尸潮$()(Born in Chaos、Rotten Creatures、Illager)：横扫+CutThrough 穿透，排成一线扫。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)高血重甲精英$()(Mutant、护盾光环 Champions)：高单击斧/战斧站桩磨；先点掉光环来源。$(br)$(li)$(bold)远程敌人$()(骷髅、吹箭、弩手)：举盾推进或投掷对射，缩距再近战。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)机制 Boss$()(Mowzie's、Cataclysm 灾变之主、维度 Boss)：走位躲技能、抓硬直输出，$(bold)记住招式前摇$()，打了就撤。$(br)$(li)$(#d4af37)Champions 词缀$()：开打前看头顶光效(Jade 浮窗确认状态)，再决定硬上或绕。"
+    }
+  ]
+}

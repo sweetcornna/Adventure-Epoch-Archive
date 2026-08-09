@@ -1,0 +1,22 @@
+# Local runtime and player data
+/.cache/
+/logs/
+/crash-reports/
+/local/
+/saves/
+/schematics/
+/xaero/
+/PCL/
+
+# Machine-specific client settings
+/options.txt
+/servers.dat
+/servers.dat_old
+/rhino.local.properties
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

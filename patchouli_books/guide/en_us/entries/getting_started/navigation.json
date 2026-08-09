@@ -1,0 +1,96 @@
+{
+  "name": "以足为尺",
+  "icon": "minecraft:compass",
+  "category": "patchouli:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)以足为尺$()$(br2)风吹过脚下小径，远山在地平线发亮。这里没有传送门、没有回家咒语——你只有一双脚、一张地图。在$(#d4af37)探险纪元$()里，每一步都算数。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)唯一的传送$()$(br2)全世界只有玩家间的 $(#d4af37)/tpa$()(对方 $(#d4af37)/tpaccept$() 同意，冷却 10 秒)。$(br2)$(#c0392b)没有$()回城、死亡点、出生点、随机传送、传送锚、路标石。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "铁魔法书的瞬移与回城法术$(#c0392b)已禁用$()，施放无效。地图能看、能标记，但永远$(#c0392b)不能点一下就过去$()。把这些刻进脑子。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一、地图：眼睛不是腿$()$(br2)本包靠 $(#d4af37)Xaero 小地图$()与$(#d4af37)世界地图$()导航。铁律：地图只负责$(bold)看$()和$(bold)记$()，从不负责送。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)小地图$()边走边用：$(br)$(li)随你转向，画地形、生物光点、洞口。$(li)善用$(#d4af37)朝向$()，先定大方向。$(li)夜里见$(#c0392b)红色敌对光点$()预警 $(#c0392b)Cave Dweller$()、$(#c0392b)雾中人$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)世界地图$()规划与记忆：$(br)$(li)默认 $(#d4af37)M$() 打开全屏(没反应去设置搜 Xaero)。$(li)只显示$(bold)探索过$()的区域，未走处是空白。$(li)可拖动、缩放俯瞰路线。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)做标记(路径点)$()——核心技能$(br2)在世界地图上移光标到目标，按新建路径点键；也可在小地图设置绑快捷键，一键标当前位置。每点可设$(#d4af37)名字、颜色、图标$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "配色约定：$(br)$(li)$(#27ae60)绿=家$()(最重要，先标)$(li)$(#3498db)蓝=补给$()(村庄、商人、矿洞、渔场)$(li)$(#c0392b)红=危险$()(精英巢、难牢、Boss 门)$(li)$(#d4af37)黄=待办$()(未探完结构)$(li)$(#9b59b6)紫=临时营地$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "标好后，小地图边缘显示$(bold)方向箭头$()与$(bold)直线距离$()，告诉你“家在身后约 700 多格”。太乱可给用不上的点关掉显示，只留当前旅程相关的几个。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二、罗盘：把想去变成方向$()$(br2)$(#d4af37)Nature's Compass$() 找群系：手持右键打开，列出所有群系可搜筛。选定后$(bold)指向最近那片$()并给出大致距离。让$(#d4af37)小地图朝向对齐罗盘$()沿向走。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "实战：先锁大方向 → 沿向在地图标一串路径点当面包屑 → 出发。$(br2)$(#d4af37)Explorer's Compass$() 找$(bold)结构$()：村庄、地牢、地标、海上巨构、废城、塔、神殿。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)When Dungeons Arise$()、$(#d4af37)YUNG's Better$()、$(#d4af37)Lost Cities$()、$(#d4af37)Towns and Towers$() 都能定位。$(br)$(#c0392b)前提$()：只能定位$(bold)已加载过$()的区域，越远越要$(bold)先走过去$()。$(#c0392b)坌$()：给的是$(bold)直线$()，中间隔山海岩浆。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三、过夜：让黑夜是休整$()$(br2)$(#d4af37)doInsomnia$() 开着，不睡$(#c0392b)幻翼$()会来；夜里有$(#c0392b)雾中人$()、$(#c0392b)Cave Dweller$()，$(#d4af37)Scaling Health$() 让怪越来越凶。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Comforts 睡袋$()——黄金装备$(br2)跳过夜晚、消幻翼疲劳，但$(#c0392b)绝不重置出生点$()。本包死亡不掉落，但重生点错了会在荒郊醒来。$(li)配方查 $(#d4af37)JEI$()(羊毛类可量产)，放 $(#d4af37)Sophisticated Backpacks$() 多带几张。$(li)$(#d4af37)吊床$()可小憩。$(li)$(#d4af37)Traveler's Backpack$() 自带睡袋。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)扎营流程$()$(br)$(li)天黑前就找地方，别等怪围上。$(li)用方块围 3×3 小窝封顶。$(li)铺睡袋睡、天亮收。$(li)临走把营地标$(#9b59b6)紫点$()。$(br)省料：掘进山体侧面更快更安全。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)四、渡海$()$(br2)海洋不是终点——$(#d4af37)WDA: Seven Seas$() 巨构、$(#d4af37)Aquamirae$() 遗迹等你。$(bold)首选原版小船$()，水面比游泳快又安全。$(#c0392b)别靠游泳加速$()：PMMO 游泳经验已设 0，永停 1 级。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把船当$(bold)移动营地$()：备食物、睡袋、工具、火把。出发前标好登船点与目标方向，靠朝向+罗盘保航线，夜里靠岸过夜。沿途岛屿沉船随手标$(#d4af37)黄点$()。贵重资源别全压一船。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)五、规划往返$()$(br2)每次远征都是一张$(bold)往返票$()。$(li)先标家($(#27ae60)绿点$())$(li)罗盘定目标方向$(li)食物($(#d4af37)AppleSkin$())、睡袋、火把($(#d4af37)RyoamicLights$())、武器、建材$(li)沿途留面包屑"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)两种走法$()：$(#d4af37)同线往返$()最稳；$(#d4af37)环线探索$()收获多但风险高，务必全程标点。队友 $(#d4af37)/tpa$() 是唯一快旅；单人更要老实规划往返。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)六、把家标在地图上$()$(br2)它是永不迷失的定海神针。建好基地第一件事：标点命名“家”，$(#27ae60)绿色$()、$(bold)始终显示$()。$(#c0392b)迷路时朝那箭头走$()。多据点同样标名，再给家标几个地标参照。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)七、迷路自救$()$(br)$(li)先停下，开世界地图，看家的$(bold)方向箭头$()对齐走。$(li)沿点亮区域回靠。$(li)没标家就用 $(#d4af37)Explorer's Compass$() 找$(#d4af37)村庄$()($(#d4af37)Guard Villagers$())。$(li)天黑围窝铺睡袋，别撞潜行猎手。$(li)有队友 $(#d4af37)/tpa$()。$(li)$(#c0392b)死亡是下下策$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)要点速记$()$(br)$(li)唯一传送：队友 $(#d4af37)/tpa$()(冷却 10 秒)$(li)地图只看不送，路用脚点亮$(li)绿家、蓝补给、红危险、黄待办、紫营地$(li)罗盘锁方向，地图规路线$(li)睡袋不动重生点，过水上船$(br)$(#d4af37)用双脚去丈量这个世界$()。路在脚下，故事也在脚下。"
+    }
+  ]
+}

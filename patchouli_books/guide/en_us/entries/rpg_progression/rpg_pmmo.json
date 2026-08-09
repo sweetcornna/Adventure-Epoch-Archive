@@ -1,0 +1,100 @@
+{
+  "name": "技艺与天赋",
+  "icon": "minecraft:experience_bottle",
+  "category": "patchouli:rpg_progression",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "冒险者，你脚下的每一镐、每一刀、每一捧收成，世界都在悄悄记账。$(br2)在《探险纪元》里，你不靠菜单加点变强，而是靠$(bold)反复做某件事$()让身体记住它——这就是 $(#d4af37)Project MMO$()（PMMO）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "PMMO 是$(bold)行为型$()技能系统：$(br)$(li)没有加点界面，做对应动作就涨经验；$(li)每个技能独立成长、独立升级。$(br2)想让某技能涨，就多做它对应的事。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本包关键事实：$(br)PMMO 的$(#d4af37)需求门槛默认关闭$()（buildRequirements=false）。$(br2)你不会因武器、盔甲等级不够而被锁住。技能在这里$(bold)纯粹给你加增益$()，而非设卡。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "可按自己的节奏玩，练技能是锦上添花，而非通关前提。$(br2)在按键设置里找到 PMMO 技能面板快捷键，可查看每项技能的当前等级与经验条。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "下面这些技能$(bold)完全正常$()、可放心成长，且与你靠双脚探险的旅程高度契合：$(br2)$(#d4af37)采矿$() — 挖矿石类方块（铁铜煤钻石等）时成长，下矿、清废墟城与地牢矿脉就是练它。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)挖掘$() — 挖泥土、沙、砂砾、黏土等软方块时成长。$(br2)$(#d4af37)伐木$() — 砍树收原木时成长，补木料搭落脚点几乎自动练满。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)农业$() — 耕地播种收割时成长，配合 Croptopia、Farmer's Delight 沿途种收。$(br2)$(#d4af37)建造$() — 放置方块时成长，搭庇护所、修桥、垒墙都在喂它。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)锻造$() — 在工作台、砧、熔炉制作修复装备时成长（Easy Anvils / Easy Magic 让铁砧附魔更顺手）。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)各类战斗技能$()：PMMO 把战斗细分，按交战方式分别成长：$(br)$(li)近战劈砍/重击（剑斧、长矛战斧、冷兵器）；$(li)远程射击（弓弩、飞刀）；"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)魔法施法（用 Iron's Spells 法术造伤，与灵敏无关，放心练）；$(li)耐受/防御（承受、被击中时成长，重甲扛精英怪与 Boss 时累积）。$(br2)你怎么打架，就在练哪一脉。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "怪物因 Scaling Health 和 Champions 越来越硬，战斗技能的自然成长正好帮你跟上难度曲线。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这些增益通常表现为对应领域$(bold)效率与产出更好$()（挖更快、收成更稳、伤害数值更优、制作更省料）。$(br2)增益是细水长流型，越练越顺手。$(br2)$(bold)最划算的是边赶路边把该做的事做扎实$()，顺手就把等级喂上了。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)红线，请刻在心里：$()$(br2)$(bold)灵敏$()（Agility）与$(bold)游泳$()（Swimming）的经验已被设为 0，永远停留在 1 级，不再成长。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "早期版本里灵敏会因疾跑、跳跃、冲刺跳疯涨，每升一级又叠移速加成，速度滚雪球失控。游泳同理。$(br2)本包$(#c0392b)把这两项经验乘数直接归零$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对你而言：$(br)$(li)$(#c0392b)别把跑步/游泳刷移速当变强路线$()，已彻底失效；$(li)该跑就跑、该游就游，但别指望技能成长或速度红利，移速加成约等于基线。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "想跨地形走得更顺，去$(bold)导航$()一节找正经办法，而非来这里刷灵敏。$(br2)归零只砍了灵敏和游泳，其余技艺$(bold)毫发无损$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "属性另一条线：$(br)PMMO 管你做事的熟练度；穿戴物带来的属性走另一套独立系统——$(#d4af37)Apotheosis + Apothic Attributes$()。各管一摊，叠起来才是完整强度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)Apotheosis$() 改造附魔与词缀：给装备加$(bold)词条（Affix）$()、允许$(bold)宝石镶嵌$()、提供 Boss 级强力装备，掏到的带词缀装备数值常远超原版同名物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)Apothic Attributes$() 是支撑词缀的属性库，引入原版没有的新属性，如$(bold)暴击几率/暴击伤害、生命偷取（吸血）$()。$(br2)这些增益来自装备本身，与 PMMO 等级是两码事。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)Curios 饰品槽$()是把属性穿上身的容器：$(br)$(li)给你额外饰品栏（戒指、护符、腰带等，独立于盔甲格）；$(li)$(bold)Relics$()与各种戒指护符塞进这些槽，带 Apothic 词缀的饰品戴上即生效。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "实操：留意饰品该放哪个槽（背包里 Curios 栏一般在角色模型旁），把暴击、吸血、抗性词缀的饰品安排进去，是早中期最易拿的白嫖属性。一件好戒指常不输大件装备。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)要点速记$()$(br)$(li)采矿+挖掘优先级最高，随主线猛涨；$(li)伐木几乎自动满；$(li)$(bold)专一$()用同类武器练你主用的战斗技能；$(li)建造被动达成；$(li)农业+锻造中期补。$(br2)$(#c0392b)绝不要跑步/游泳刷灵敏与游泳——那两项已经死了。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)界面调整$()$(br2)本包默认隐藏 PMMO 左上角常驻技能列表，避免“挖掘 / 战斗 / 采矿”等文字长期挡住视野。$(br2)这只影响 HUD 显示，不影响经验、等级、增益或 PMMO 技能面板。"
+    }
+  ]
+}

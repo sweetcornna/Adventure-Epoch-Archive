@@ -1,0 +1,100 @@
+{
+  "name": "结伴同行",
+  "icon": "minecraft:white_banner",
+  "category": "patchouli:getting_started",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜里营火噼啪，同伴在三百格外的针叶林迷了路。$(br2)在《探险纪元》里没有传送锚——你们只有双脚、一条船和一句喊出去的“等我”。$(br2)这一节讲怎样把孤身旅人拧成一支队伍。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)离线局域网提示$()$(br2)本包已加入 $(#d4af37)LAN Server Properties$()。主机开单人世界后点“对局域网开放”，可手动关闭 $(#d4af37)online-mode$()，让离线模式客户端加入。$(br2)只在可信局域网/私有网络使用，并先备份存档。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一、唯一的传送$()$(br2)能把你瞬间挪走的指令，只有一个：$(#d4af37)/tpa$()。$(br2)由 FTB Essentials 提供，作用是“请求传送到某位玩家身边”。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)/tpa 基本流程$()$(br2)$(li)你去找 Alex：输入 $(#d4af37)/tpa Alex$()。$(li)Alex 收到请求，由$(bold)他$()输入 /tpaccept 接受，或 /tpdeny 拒绝。$(br2)记住：$(#d4af37)/tpa <名字>$()是“我去找你”，传送发起者自己。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)反向用法$()$(br2)想把同伴叫到$(bold)你$()身边（你已探好 Boss 门口）：让$(bold)他$()对你发 /tpa 你的名字，再由你 /tpaccept。$(br2)$(#c0392b)谁发起谁移动，别搞反$()，否则探路的人白探。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)冷却 10 秒$()$(br2)/tpa 有 10 秒冷却。$(br2)它$(bold)不是$()赶路的交通工具，而是“队友已到目的地、把掉队人捞过去”的汇合手段。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)会被打断的坑$()$(br2)接受前有等待窗口。$(br2)$(#c0392b)接受传送的瞬间，发起者别战斗、别掉落、别站岩浆边$()。落点不安全时，虽不掉落，但旅程节奏全断。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)别找不存在的指令$()$(br2)本包$(#c0392b)没有$() /home、/back、/spawn、/warp、/rtp，也没有传送锚、Waystone、地图打点传送。$(br2)别服的肌肉记忆在这里一律敲空。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Xaero 的小地图与世界地图$(bold)只能看、只能标记，点了不会传送$()。$(br2)死了也回不到死亡点（没有 /back），贵重成果要靠脚走回去取。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)小贴士$()$(br2)约定一个“暗号词”。$(br2)如规定“收到 tpa 先回一句‘稳’再接受”，确保发起者已站定、不在半空或战斗中。一句话省下无数落点惨案。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二、用 FTB Teams 组队$()$(br2)传送解决“人怎么聚”，FTB Teams 解决“队伍怎么算一家人”。$(br2)主线靠 $(#d4af37)FTB Quests$() 推进，而$(bold)任务进度按队伍共享$()——这是必须开局组队的核心理由。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)怎么建队$()$(br2)打开 FTB Teams 界面，$(#d4af37)创建队伍 Party$()，把同伴$(#d4af37)邀请 Invite$()进来，对方接受即可。$(br2)单人默认在个人队伍里，必须主动建 Party 互相加入，才算同一队。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)共享进度的真正含义$()$(br2)同 Party 后，任务的$(bold)解锁与完成状态在队内共享$()。$(br2)A 在暮色森林打完的章节节点，B 那边对应任务也会推进/解锁——分头行动不浪费，不必挤一起重复交任务。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)开局必做顺序$()$(br2)$(li)三人先在出生点附近会合。$(li)建 Party、互邀确认，肉眼确认是同一支队。$(li)一起开 FTB Quests，看清第一章要什么。$(li)再决定谁采什么、谁探哪条线，之后分头。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)易踩的坑$()$(br2)$(li)$(#c0392b)没真正进同 Party 就分头跑$()：进度不互通，白干一段。务必在面板确认成员名单。$(li)很多奖励是“每人各自领取”的箱子式奖励，拿不准就各自打开任务、各自领。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三、没有传送点，怎么汇合$()$(br2)人散开容易，聚回来全靠走和船。$(br2)$(bold)方法 A·一人坐镇$()：一名队员留在目标点或安全营地不动，掉队人直接 $(#d4af37)/tpa 他$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)始终保证队里有一个“锚点人”站着别动$()，其他人就永远有回家的路。$(br2)探图同理：派一人探到新地标并站定，再让全队 /tpa 这名探路者过去，一步到位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)方法 B·共享坐标$()$(br2)全队都在移动、没人当锚点时：$(li)一人按 $(#d4af37)F3$() 读坐标报给队友。$(li)在 Xaero 地图$(bold)手动新建 Waypoint$()填入坐标，边缘显示方向与距离。$(li)朝指示方向走过去，先到的人再当锚点。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)方法 C·水路汇合$()$(br2)本包有 When Dungeons Arise: Seven Seas / Aquamirae 等海上结构。$(br2)跨海域时$(bold)船$()是正经交通工具，做几条随身带。带桨手前探、其余人 /tpa 跟上也成立。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)赶路的红线$()$(br2)$(#c0392b)别把跑步/疾跑/游泳当成练等级或加速度的手段$()。$(br2)PMMO 的“灵敏”“游泳”经验已设为 0、永停 1 级，刷它们纯属浪费，对移速几乎无加成。老实走路、骑乘、坐船。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)统一“返航锚点人”$()$(br2)每次出发前约定$(bold)这趟谁是锚点$()（通常是后勤、最不需冲前的人）。$(br2)锚点人待在营地或已点亮的安全区，全队 /tpa 都指向他——哪怕有人被 Cave Dweller 追到天涯，也总有回队的路。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)小贴士·床与睡袋$()$(br2)$(bold)Comforts$() 的睡袋/吊床能全队跳过夜晚，却$(bold)不会重置重生点$()；睡普通床会把重生点设到床边。$(br2)多人出门用睡袋过夜，避免谁把全队重生点改到荒郊。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)要点速记$()$(br2)$(li)唯一传送 $(#d4af37)/tpa$()，冷却 10 秒，发起者移动。$(li)开局建 Party，进度队内共享。$(li)汇合靠锚点人、坐标地图、船。$(li)出门用睡袋过夜，不乱睡床。$(li)永远有人替你站着别动，等你回来。"
+    }
+  ]
+}

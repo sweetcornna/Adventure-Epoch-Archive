@@ -1,0 +1,135 @@
+# FTB Essentials 服务器配置 — 本整合包规则：仅允许玩家之间 /tpa 传送
+# 其余所有传送/作弊/快速旅行类指令全部关闭 (enabled: false)
+# 由 defaultconfigs/ 自动播种到 world/serverconfig/ftbessentials-server.snbt
+
+{
+	teleportation: {
+		# 仅 tpa 开启：玩家A申请传送到玩家B身边，B同意后生效
+		back: {
+			enabled: false
+			cooldown: 30
+			warmup: 0
+			max: 10
+			only_on_death: false
+		}
+		spawn: {
+			enabled: false
+			cooldown: 10
+			warmup: 0
+		}
+		playerspawn: {
+			enabled: false
+			cooldown: 10
+			warmup: 0
+		}
+		warp: {
+			enabled: false
+			cooldown: 10
+			warmup: 0
+		}
+		home: {
+			enabled: false
+			cooldown: 10
+			warmup: 0
+			max: 1
+		}
+		tpa: {
+			enabled: true
+			cooldown: 10
+			warmup: 0
+		}
+		rtp: {
+			enabled: false
+			cooldown: 600
+			warmup: 0
+			max_tries: 100
+			min_distance: 500
+			max_distance: 25000
+			dimension_whitelist: [ ]
+			dimension_blacklist: ["minecraft:the_end"]
+		}
+		tpl: {
+			enabled: false
+		}
+		tpx: {
+			enabled: false
+		}
+		jump: {
+			enabled: false
+		}
+		blacklists: {
+			from: [ ]
+			to: [ ]
+		}
+	}
+	admin: {
+		heal: {
+			enabled: false
+		}
+		feed: {
+			enabled: false
+		}
+		extinguish: {
+			enabled: false
+		}
+		fly: {
+			enabled: false
+		}
+		speed: {
+			enabled: false
+		}
+		god: {
+			enabled: false
+		}
+		invsee: {
+			enabled: false
+		}
+		mute: {
+			enabled: false
+		}
+		kit: {
+			enabled: false
+		}
+		tp_offline: {
+			enabled: false
+		}
+	}
+	misc: {
+		kickme: {
+			enabled: true
+		}
+		trashcan: {
+			enabled: false
+		}
+		rec: {
+			enabled: false
+		}
+		hat: {
+			enabled: false
+		}
+		nick: {
+			enabled: false
+		}
+		enderchest: {
+			enabled: false
+		}
+		crafting: {
+			enabled: false
+		}
+		stonecutter: {
+			enabled: false
+		}
+		anvil: {
+			enabled: false
+		}
+		smithing: {
+			enabled: false
+		}
+		leaderboard: {
+			enabled: false
+		}
+		near: {
+			enabled: false
+		}
+	}
+}

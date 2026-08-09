@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_dungeons"
+	group: "1A0000000000AAA1"
+	id: "C300000000000001"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C300000000000101"
+			title: "踏入地牢"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:mossy_cobblestone" }
+			subtitle: "找到第一座地牢"
+			description: [
+				"When Dungeons Arise、Dungeon Crawl、Integrated Dungeons and Structures 在世界各地藏匿了风格各异的地牢。"
+				""
+				"找到一座地牢，从刷怪笼附近收集线状物——这是地牢的标志。"
+			]
+			tasks: [{ id: "C300000000000102", type: "item", item: { id: "minecraft:string", count: 8 } }]
+			rewards: [
+				{ id: "C300000000000103", type: "item", item: { id: "minecraft:arrow", count: 32 } }
+				{ id: "C300000000000104", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C300000000000201"
+			title: "亡灵克星"
+			x: 2.0d
+			y: -1.0d
+			icon: { id: "minecraft:bone" }
+			subtitle: "击杀10只骷髅"
+			description: [
+				"地牢中亡灵成群。清理骷髅，收集骨头用于制作骨粉与驯服狼。"
+			]
+			dependencies: ["C300000000000101"]
+			tasks: [{ id: "C300000000000202", type: "kill", entity: "minecraft:skeleton", value: 10L }]
+			rewards: [
+				{ id: "C300000000000203", type: "item", item: { id: "minecraft:bone", count: 8 } }
+				{ id: "C300000000000204", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C300000000000301"
+			title: "丧尸潮"
+			x: 2.0d
+			y: 1.0d
+			icon: { id: "minecraft:rotten_flesh" }
+			subtitle: "击杀15只僵尸"
+			description: [
+				"Born in Chaos 与 Mutant Monsters 让夜晚与地牢更加凶险。"
+				""
+				"清理涌来的僵尸群。"
+			]
+			dependencies: ["C300000000000101"]
+			tasks: [{ id: "C300000000000302", type: "kill", entity: "minecraft:zombie", value: 15L }]
+			rewards: [
+				{ id: "C300000000000303", type: "item", item: { id: "minecraft:cooked_beef", count: 8 } }
+				{ id: "C300000000000304", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C300000000000401"
+			title: "蜘蛛巢穴"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "minecraft:spider_eye" }
+			subtitle: "击杀10只蜘蛛"
+			description: [
+				"洞穴蜘蛛与毒液是地牢深处的威胁。"
+			]
+			dependencies: ["C300000000000201"]
+			tasks: [{ id: "C300000000000402", type: "kill", entity: "minecraft:spider", value: 10L }]
+			rewards: [
+				{ id: "C300000000000403", type: "item", item: { id: "minecraft:milk_bucket", count: 1 } }
+				{ id: "C300000000000404", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C300000000000501"
+			title: "苦力怕危机"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "minecraft:gunpowder" }
+			subtitle: "击杀8只苦力怕"
+			description: [
+				"小心爆炸！收集火药用于制作 TNT 与烟花火箭。"
+			]
+			dependencies: ["C300000000000301"]
+			tasks: [{ id: "C300000000000502", type: "kill", entity: "minecraft:creeper", value: 8L }]
+			rewards: [
+				{ id: "C300000000000503", type: "item", item: { id: "minecraft:gunpowder", count: 6 } }
+				{ id: "C300000000000504", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C300000000000601"
+			title: "矿洞要塞"
+			x: 6.0d
+			y: 0.0d
+			icon: { id: "minecraft:rail" }
+			subtitle: "探索废弃矿井"
+			description: [
+				"YUNG's Better Mineshafts 重塑了废弃矿井。"
+				""
+				"从矿车宝箱沿线收集铁轨，深入矿井寻宝。"
+			]
+			dependencies: ["C300000000000401", "C300000000000501"]
+			tasks: [{ id: "C300000000000602", type: "item", item: { id: "minecraft:rail", count: 6 } }]
+			rewards: [
+				{ id: "C300000000000603", type: "item", item: { id: "minecraft:iron_ingot", count: 4 } }
+				{ id: "C300000000000604", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C300000000000701"
+			title: "要塞之眼"
+			x: 8.0d
+			y: -1.0d
+			icon: { id: "minecraft:ender_pearl" }
+			subtitle: "收集末影珍珠"
+			description: [
+				"YUNG's Better Strongholds 重塑了要塞。"
+				""
+				"击杀末影人收集末影珍珠，它通往末地，也是大量装备的素材。"
+			]
+			dependencies: ["C300000000000601"]
+			tasks: [{ id: "C300000000000702", type: "item", item: { id: "minecraft:ender_pearl", count: 4 } }]
+			rewards: [
+				{ id: "C300000000000703", type: "item", item: { id: "minecraft:golden_apple", count: 1 } }
+				{ id: "C300000000000704", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C300000000000801"
+			title: "酒馆与遗迹"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:bookshelf" }
+			subtitle: "探索更多结构"
+			description: [
+				"Dungeons and Taverns、Structory、Philip's Ruins 增添了大量探索点。"
+				""
+				"从结构的书架与宝箱中收集书本，为附魔做准备。"
+			]
+			dependencies: ["C300000000000601"]
+			tasks: [{ id: "C300000000000802", type: "item", item: { id: "minecraft:book", count: 3 } }]
+			rewards: [
+				{ id: "C300000000000803", type: "item", item: { id: "minecraft:lapis_lazuli", count: 12 } }
+				{ id: "C300000000000804", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C300000000000901"
+			title: "附魔之力"
+			x: 10.0d
+			y: 0.0d
+			icon: { id: "minecraft:enchanting_table" }
+			subtitle: "建造附魔台"
+			description: [
+				"Apotheosis 强化了附魔系统。"
+				""
+				"建造附魔台，用书架包围它以解锁高级附魔。"
+			]
+			dependencies: ["C300000000000701", "C300000000000801"]
+			tasks: [{ id: "C300000000000902", type: "item", item: { id: "minecraft:enchanting_table", count: 1 } }]
+			rewards: [
+				{ id: "C300000000000903", type: "item", item: { id: "minecraft:experience_bottle", count: 8 } }
+				{ id: "C300000000000904", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C300000000000A01"
+			title: "地牢征服者"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "cataclysm:bone_reptile_helmet" }
+			subtitle: "准备迎战强敌"
+			description: [
+				"你已扫荡了普通地牢的怪物。"
+				""
+				"但真正的考验才刚开始——L_Ender's Cataclysm 与 Bosses of Mass Destruction 的史诗Boss正等着你。"
+			]
+			dependencies: ["C300000000000901"]
+			tasks: [{ id: "C300000000000A02", type: "checkmark" }]
+			rewards: [
+				{ id: "C300000000000A03", type: "item", item: { id: "minecraft:diamond", count: 3 } }
+				{ id: "C300000000000A04", type: "xp", xp: 60 }
+			]
+		}
+
+			{
+				id: "C300000000000B01"
+				title: "药剂远征包"
+				x: 10.0d
+				y: 2.5d
+				icon: { id: "minecraft:brewing_stand" }
+				subtitle: "给地牢和Boss战准备消耗品"
+				description: [
+					"地牢越深，随机精英与恐怖生物越多。真正稳定的队伍不会只靠一把剑硬闯。"
+					""
+					"准备酿造台、玻璃瓶和金胡萝卜，开始储备夜视、治疗、抗火与水下呼吸等远征药剂。"
+				]
+				dependencies: ["C300000000000901", "C200000000000A01"]
+				tasks: [
+					{ id: "C300000000000B02", type: "item", item: { id: "minecraft:brewing_stand", count: 1 } }
+					{ id: "C300000000000B03", type: "item", item: { id: "minecraft:glass_bottle", count: 6 } }
+					{ id: "C300000000000B04", type: "item", item: { id: "minecraft:golden_carrot", count: 4 } }
+				]
+				rewards: [
+					{ id: "C300000000000B05", type: "item", item: { id: "minecraft:blaze_powder", count: 4 } }
+					{ id: "C300000000000B06", type: "xp", xp: 40 }
+				]
+			}
+			{
+				id: "C300000000000C01"
+				title: "战利品库房"
+				x: 12.0d
+				y: 2.5d
+				icon: { id: "minecraft:barrel" }
+				subtitle: "把地牢收益变成长期战力"
+				description: [
+					"扫荡地牢后别把词缀装备、宝石、法术材料和食物全塞进一个箱子。"
+					""
+					"准备桶、物品展示框与铁砧，把基地整理成能支撑长期远征的补给站。"
+				]
+				dependencies: ["C300000000000901"]
+				tasks: [
+					{ id: "C300000000000C02", type: "item", item: { id: "minecraft:barrel", count: 4 } }
+					{ id: "C300000000000C03", type: "item", item: { id: "minecraft:item_frame", count: 4 } }
+					{ id: "C300000000000C04", type: "item", item: { id: "minecraft:anvil", count: 1 } }
+				]
+				rewards: [
+					{ id: "C300000000000C05", type: "item", item: { id: "minecraft:experience_bottle", count: 12 } }
+					{ id: "C300000000000C06", type: "xp", xp: 40 }
+				]
+			}
+	]
+}

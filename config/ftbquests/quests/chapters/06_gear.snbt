@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_gear"
+	group: "1A0000000000AAA1"
+	id: "C600000000000001"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C600000000000101"
+			title: "进阶之路"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:netherite_ingot" }
+			subtitle: "迈向强力装备"
+			description: [
+				"是时候打造真正的战斗装备了。"
+				""
+				"Apotheosis 提供词缀装备与宝石，Iron's Spells 带来法术，Artifacts 与 Relics 提供饰品，Curios 提供饰品槽。先升级到下界合金。"
+			]
+			tasks: [{ id: "C600000000000102", type: "item", item: { id: "minecraft:netherite_ingot", count: 1 } }]
+			rewards: [
+				{ id: "C600000000000103", type: "item", item: { id: "minecraft:gold_ingot", count: 8 } }
+				{ id: "C600000000000104", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C600000000000201"
+			title: "词缀宝藏"
+			x: 2.0d
+			y: -1.0d
+			icon: { id: "minecraft:chest" }
+			subtitle: "寻找词缀装备"
+			description: [
+				"Apotheosis 让怪物与宝箱掉落带有词缀的装备。"
+				""
+				"探索结构，收集你找到的钻石用于附魔台强化。本任务以钻石作为进度凭证。"
+			]
+			dependencies: ["C600000000000101"]
+			tasks: [{ id: "C600000000000202", type: "item", item: { id: "minecraft:diamond", count: 6 } }]
+			rewards: [
+				{ id: "C600000000000203", type: "item", item: { id: "minecraft:diamond", count: 4 } }
+				{ id: "C600000000000204", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C600000000000301"
+			title: "附魔大师"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "minecraft:enchanted_book" }
+			subtitle: "获得一本附魔书"
+			description: [
+				"Apotheosis 的附魔台可在书架包围下解锁更高等级的附魔。"
+				""
+				"获得一本附魔书，强化你的武器或工具。"
+			]
+			dependencies: ["C600000000000201"]
+			tasks: [{ id: "C600000000000302", type: "item", item: { id: "minecraft:enchanted_book", count: 1 } }]
+			rewards: [
+				{ id: "C600000000000303", type: "item", item: { id: "minecraft:lapis_lazuli", count: 16 } }
+				{ id: "C600000000000304", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C600000000000401"
+			title: "法术初窥"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "minecraft:book" }
+			subtitle: "踏入法术之道"
+			description: [
+				"Iron's Spells 'n Spellbooks 带来完整的法师玩法。"
+				""
+				"收集书本与紫水晶，准备制作你的第一本法术书。完成本任务表示你已踏上法师之路。"
+			]
+			dependencies: ["C600000000000201"]
+			tasks: [
+				{ id: "C600000000000402", type: "item", item: { id: "minecraft:book", count: 3 } }
+				{ id: "C600000000000403", type: "item", item: { id: "minecraft:amethyst_shard", count: 4 } }
+			]
+			rewards: [
+				{ id: "C600000000000404", type: "item", item: { id: "minecraft:experience_bottle", count: 8 } }
+				{ id: "C600000000000405", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C600000000000501"
+			title: "饰品收藏家"
+			x: 6.0d
+			y: 0.0d
+			icon: { id: "minecraft:gold_ingot" }
+			subtitle: "佩戴你的第一件饰品"
+			description: [
+				"Artifacts、Relics 与 Curios 提供大量可佩戴的强力饰品。"
+				""
+				"探索地牢宝箱寻找饰品。收集黄金用于相关合成。"
+			]
+			dependencies: ["C600000000000301", "C600000000000401"]
+			tasks: [{ id: "C600000000000502", type: "item", item: { id: "minecraft:gold_ingot", count: 6 } }]
+			rewards: [
+				{ id: "C600000000000503", type: "item", item: { id: "minecraft:gold_block", count: 2 } }
+				{ id: "C600000000000504", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C600000000000601"
+			title: "技能修行"
+			x: 8.0d
+			y: -1.0d
+			icon: { id: "minecraft:iron_pickaxe" }
+			subtitle: "提升你的专精"
+			description: [
+				"Project MMO 让你通过行动提升各类技能。"
+				""
+				"持续挖矿、战斗与采集，技能会随之成长。本任务收集铁锭代表勤勉的修行。"
+			]
+			dependencies: ["C600000000000501"]
+			tasks: [{ id: "C600000000000602", type: "item", item: { id: "minecraft:iron_ingot", count: 16 } }]
+			rewards: [
+				{ id: "C600000000000603", type: "item", item: { id: "minecraft:experience_bottle", count: 12 } }
+				{ id: "C600000000000604", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C600000000000701"
+			title: "下界合金护甲"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:netherite_chestplate" }
+			subtitle: "打造顶级护甲"
+			description: [
+				"用下界合金升级你的钻石护甲。"
+				""
+				"配合 Apotheosis 的宝石插槽，护甲将获得额外属性。"
+			]
+			dependencies: ["C600000000000501"]
+			tasks: [{ id: "C600000000000702", type: "item", item: { id: "minecraft:netherite_chestplate", count: 1 } }]
+			rewards: [
+				{ id: "C600000000000703", type: "item", item: { id: "minecraft:golden_apple", count: 3 } }
+				{ id: "C600000000000704", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C600000000000801"
+			title: "信标荣光"
+			x: 10.0d
+			y: 0.0d
+			icon: { id: "minecraft:beacon" }
+			subtitle: "建立你的信标"
+			description: [
+				"用击败凋零所得的下界之星建造信标。"
+				""
+				"信标为据点提供持续增益，是团队实力的象征。"
+			]
+			dependencies: ["C600000000000601", "C600000000000701"]
+			tasks: [{ id: "C600000000000802", type: "item", item: { id: "minecraft:beacon", count: 1 } }]
+			rewards: [
+				{ id: "C600000000000803", type: "item", item: { id: "minecraft:diamond_block", count: 2 } }
+				{ id: "C600000000000804", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C600000000000901"
+			title: "传奇冒险者"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "cataclysm:infernal_forge" }
+			subtitle: "迎接最终挑战"
+			description: [
+				"你已集齐顶级装备、法术与饰品。"
+				""
+				"现在，整合包中最强大的史诗Boss正等待着你与队友的终极挑战。"
+			]
+			dependencies: ["C600000000000801"]
+			tasks: [{ id: "C600000000000902", type: "checkmark" }]
+			rewards: [
+				{ id: "C600000000000903", type: "item", item: { id: "minecraft:netherite_ingot", count: 2 } }
+				{ id: "C600000000000904", type: "xp", xp: 100 }
+			]
+		}
+
+			{
+				id: "C600000000000A01"
+				title: "齿轮初鸣"
+				x: 6.0d
+				y: 2.5d
+				icon: { id: "create:water_wheel" }
+				subtitle: "让 Create 的动力转起来"
+				description: [
+					"Create 不强制通关，但它能把基地从临时仓库变成真正的工坊。"
+					""
+					"先从水车、传动轴与齿轮开始：有稳定动力，才谈得上自动加工。"
+				]
+				dependencies: ["C600000000000501"]
+				tasks: [
+					{ id: "C600000000000A02", type: "item", item: { id: "create:water_wheel", count: 1 } }
+					{ id: "C600000000000A03", type: "item", item: { id: "create:shaft", count: 8 } }
+					{ id: "C600000000000A04", type: "item", item: { id: "create:cogwheel", count: 4 } }
+				]
+				rewards: [
+					{ id: "C600000000000A05", type: "item", item: { id: "create:andesite_alloy", count: 8 } }
+					{ id: "C600000000000A06", type: "xp", xp: 50 }
+				]
+			}
+			{
+				id: "C600000000000B01"
+				title: "自动加工台"
+				x: 8.0d
+				y: 2.5d
+				icon: { id: "create:mechanical_press" }
+				subtitle: "把重复劳动交给机器"
+				description: [
+					"机械压机、置物台与搅拌器是 Create 前期最实用的自动加工三件套。"
+					""
+					"它不会替你冒险，但能让矿物、材料和远征补给的准备效率大幅提高。"
+				]
+				dependencies: ["C600000000000A01"]
+				tasks: [
+					{ id: "C600000000000B02", type: "item", item: { id: "create:mechanical_press", count: 1 } }
+					{ id: "C600000000000B03", type: "item", item: { id: "create:depot", count: 1 } }
+					{ id: "C600000000000B04", type: "item", item: { id: "create:mechanical_mixer", count: 1 } }
+				]
+				rewards: [
+					{ id: "C600000000000B05", type: "item", item: { id: "minecraft:iron_ingot", count: 12 } }
+					{ id: "C600000000000B06", type: "xp", xp: 60 }
+				]
+			}
+			{
+				id: "C600000000000C01"
+				title: "战前后勤"
+				x: 10.0d
+				y: 2.5d
+				icon: { id: "farmersdelight:cooking_pot" }
+				subtitle: "用料理支撑长线Boss战"
+				description: [
+					"顶级装备之外，真正决定远征稳定性的往往是食物、药剂和补给节奏。"
+					""
+					"准备厨刀、炊锅与高饱和炖菜，给第七章和终末试炼建立可靠后勤。"
+				]
+				dependencies: ["C600000000000501"]
+				tasks: [
+					{ id: "C600000000000C02", type: "item", item: { id: "farmersdelight:iron_knife", count: 1 } }
+					{ id: "C600000000000C03", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 } }
+					{ id: "C600000000000C04", type: "item", item: { id: "farmersdelight:beef_stew", count: 4 } }
+				]
+				rewards: [
+					{ id: "C600000000000C05", type: "item", item: { id: "minecraft:golden_carrot", count: 8 } }
+					{ id: "C600000000000C06", type: "xp", xp: 60 }
+				]
+			}
+	]
+}

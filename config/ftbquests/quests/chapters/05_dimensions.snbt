@@ -1,0 +1,232 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_dimensions"
+	group: "1A0000000000AAA1"
+	id: "C500000000000001"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C500000000000101"
+			title: "黄昏入口"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "twilightforest:twilight_oak_sapling" }
+			subtitle: "建造暮色森林传送门"
+			description: [
+				"挖一个 2x2 的水池，四周种花，向水中投入钻石。"
+				""
+				"踏入永恒黄昏的暮色森林——这是一片自带完整Boss与进度链的维度。"
+			]
+			tasks: [{ id: "C500000000000102", type: "dimension", dimension: "twilightforest:twilight_forest" }]
+			rewards: [
+				{ id: "C500000000000103", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }
+				{ id: "C500000000000104", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C500000000000201"
+			title: "林间猎食"
+			x: 2.0d
+			y: -1.0d
+			icon: { id: "twilightforest:raw_venison" }
+			subtitle: "狩猎鹿肉"
+			description: [
+				"暮色森林里栖息着鹿与野猪。"
+				""
+				"狩猎并烹饪鹿肉，补充远征的口粮。"
+			]
+			dependencies: ["C500000000000101"]
+			tasks: [{ id: "C500000000000202", type: "item", item: { id: "twilightforest:raw_venison", count: 3 } }]
+			rewards: [
+				{ id: "C500000000000203", type: "item", item: { id: "minecraft:bread", count: 8 } }
+				{ id: "C500000000000204", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C500000000000301"
+			title: "娜迦战役"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "twilightforest:naga_trophy" }
+			subtitle: "击败娜迦"
+			description: [
+				"娜迦是暮色森林的第一个Boss，盘踞在巨石迷宫中。"
+				""
+				"击败它获得娜迦战利品，开启后续Boss链。"
+			]
+			dependencies: ["C500000000000201"]
+			tasks: [{ id: "C500000000000302", type: "item", item: { id: "twilightforest:naga_trophy", count: 1 } }]
+			rewards: [
+				{ id: "C500000000000303", type: "item", item: { id: "minecraft:diamond", count: 3 } }
+				{ id: "C500000000000304", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C500000000000401"
+			title: "巫妖之塔"
+			x: 6.0d
+			y: -1.0d
+			icon: { id: "twilightforest:lich_trophy" }
+			subtitle: "击败巫妖"
+			description: [
+				"巫妖盘踞在巫妖塔顶，是暮色森林的第二个Boss。"
+				""
+				"击败它获得巫妖战利品，证明你已掌握这片维度的力量。"
+			]
+			dependencies: ["C500000000000301"]
+			tasks: [{ id: "C500000000000402", type: "item", item: { id: "twilightforest:lich_trophy", count: 1 } }]
+			rewards: [
+				{ id: "C500000000000403", type: "item", item: { id: "minecraft:experience_bottle", count: 12 } }
+				{ id: "C500000000000404", type: "xp", xp: 80 }
+			]
+		}
+		{
+			id: "C500000000000501"
+			title: "铁木装备"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "twilightforest:ironwood_ingot" }
+			subtitle: "冶炼铁木锭"
+			description: [
+				"娜迦掉落的鳞片可制作铁木锭。"
+				""
+				"铁木装备是暮色森林早期的强力护甲材料。"
+			]
+			dependencies: ["C500000000000301"]
+			tasks: [{ id: "C500000000000502", type: "item", item: { id: "twilightforest:ironwood_ingot", count: 3 } }]
+			rewards: [
+				{ id: "C500000000000503", type: "item", item: { id: "minecraft:iron_ingot", count: 6 } }
+				{ id: "C500000000000504", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C500000000000601"
+			title: "蓝天彼端"
+			x: 6.0d
+			y: 1.0d
+			icon: { id: "minecraft:cornflower" }
+			subtitle: "打开可选维度路线"
+			description: [
+				"整合包还提供 Blue Skies、The Undergarden、Deeper and Darker、The Bumblezone 等维度。"
+				""
+				"这里不是强迫你清空所有世界，而是把可选远征摆到地图上：先备好萤石、方块、药水和回程标记，再挑一扇门出发。"
+			]
+			dependencies: ["C500000000000401"]
+			tasks: [{ id: "C500000000000602", type: "item", item: { id: "minecraft:glowstone", count: 4 } }]
+			rewards: [
+				{ id: "C500000000000603", type: "item", item: { id: "minecraft:glowstone", count: 8 } }
+				{ id: "C500000000000604", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C500000000000701"
+			title: "深暗彼端"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:echo_shard" }
+			subtitle: "为 Otherside 做准备"
+			description: [
+				"Deeper and Darker 在深暗之域之下开辟了新的恐怖维度。"
+				""
+				"在远古城市收集回响碎片，练习潜行、封声和撤退路线。目标是准备，而不是赤手空拳硬扛监守者。"
+			]
+			dependencies: ["C500000000000601"]
+			tasks: [{ id: "C500000000000702", type: "item", item: { id: "minecraft:echo_shard", count: 3 } }]
+			rewards: [
+				{ id: "C500000000000703", type: "item", item: { id: "minecraft:golden_apple", count: 2 } }
+				{ id: "C500000000000704", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C500000000000901"
+			title: "幽暗之地"
+			x: 8.0d
+			y: 2.5d
+			icon: { id: "undergarden:cloggrum_ingot" }
+			subtitle: "进入地下国度 The Undergarden"
+			description: [
+				"The Undergarden 是一整片发光菌海与立体洞窟组成的地下国度。"
+				""
+				"找到入口后先标门、铺光、带方块搭桥；这里奖励探索和采样，不要求你一次打穿所有深处威胁。"
+			]
+			dependencies: ["C500000000000601"]
+			tasks: [
+				{ id: "C500000000000902", type: "dimension", dimension: "undergarden:undergarden" }
+				{ id: "C500000000000903", type: "item", item: { id: "undergarden:cloggrum_ingot", count: 2 } }
+			]
+			rewards: [
+				{ id: "C500000000000904", type: "item", item: { id: "minecraft:torch", count: 48 } }
+				{ id: "C500000000000905", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C500000000000A01"
+			title: "蜂巢维度"
+			x: 8.0d
+			y: 4.0d
+			icon: { id: "minecraft:honeycomb" }
+			subtitle: "探访 The Bumblezone"
+			description: [
+				"The Bumblezone 把蜂巢扩成一整个维度：蜂蜜、蜂蜡、蜂群和迷宫都可能成为资源。"
+				""
+				"这条支线偏探索与采集。尊重蜂群，带好食物与方块，不要把它当成刷怪场硬冲。"
+			]
+			dependencies: ["C500000000000601"]
+			tasks: [
+				{ id: "C500000000000A02", type: "dimension", dimension: "the_bumblezone:the_bumblezone" }
+				{ id: "C500000000000A03", type: "item", item: { id: "minecraft:honeycomb", count: 8 } }
+				{ id: "C500000000000A04", type: "item", item: { id: "minecraft:honey_bottle", count: 4 } }
+			]
+			rewards: [
+				{ id: "C500000000000A05", type: "item", item: { id: "minecraft:cookie", count: 16 } }
+				{ id: "C500000000000A06", type: "xp", xp: 50 }
+			]
+		}
+		{
+			id: "C500000000000B01"
+			title: "蔚蓝双界"
+			x: 10.0d
+			y: 2.5d
+			icon: { id: "blue_skies:blue_journal" }
+			subtitle: "踏入 Everbright 与 Everdawn"
+			description: [
+				"Blue Skies 一次给出 Everbright 与 Everdawn 两个相互映照的天空维度。"
+				""
+				"高空、断崖和专属地牢是主要威胁。带慢落、方块和滑翔手段，把每个入口都建成能回来的前哨。"
+			]
+			dependencies: ["C500000000000601"]
+			tasks: [
+				{ id: "C500000000000B02", type: "dimension", dimension: "blue_skies:everbright" }
+				{ id: "C500000000000B03", type: "dimension", dimension: "blue_skies:everdawn" }
+				{ id: "C500000000000B04", type: "item", item: { id: "blue_skies:charoite", count: 2 } }
+			]
+			rewards: [
+				{ id: "C500000000000B05", type: "item", item: { id: "minecraft:feather", count: 12 } }
+				{ id: "C500000000000B06", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C500000000000801"
+			title: "维度旅人"
+			x: 12.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:nether_star" }
+			subtitle: "维度冒险者"
+			description: [
+				"你已征服暮色森林并触及深暗彼端；更多维度支线则会继续拓宽旅程。"
+				""
+				"现在是时候打磨你的装备与能力了——Apotheosis、Iron's Spells、Artifacts 将助你登峰造极。"
+			]
+			dependencies: ["C500000000000501", "C500000000000701"]
+			tasks: [{ id: "C500000000000802", type: "checkmark" }]
+			rewards: [
+				{ id: "C500000000000803", type: "item", item: { id: "minecraft:diamond_block", count: 1 } }
+				{ id: "C500000000000804", type: "xp", xp: 80 }
+			]
+		}
+	]
+}

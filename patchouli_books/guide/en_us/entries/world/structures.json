@@ -1,0 +1,96 @@
+{
+  "name": "据点巡礼",
+  "icon": "minecraft:filled_map",
+  "category": "patchouli:world",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜风掠过山脊，你蹲在苔石后望向谷底——那被藤蔓啃噬的塔尖、半埋的拱门、泊在海湾里桅杆比城墙还高的巨船。$(br2)冒险者，这就是《探险纪元》的诱惑：抵达每一处据点，都靠双脚一步步量出来。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)总纲先记牢$()$(br2)本包$(#c0392b)没有$()坐标、锚点、回城传送。$(br)$(#d4af37)唯一$()的传送是队友间的 /tpa（对方 /tpaccept 接受）。$(br2)所以「探远点的据点」永远是一次带补给、留退路、做标记的小型远征。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一、读地形找据点$()$(br2)你不能打坐标，但有眼睛、罗盘神器、Xaero 地图记账。$(br2)$(li)每爬上高地、每开新海岸，先 360 度扫一圈天际线，认轮廓特征。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)Explorer's Compass$()（探险者罗盘）$(br2)定位$(bold)结构$()的核心工具。右键打开，可搜索并指向任意已生成结构类型。$(br2)它给你方向与距离，不是传送——照箭头一步步走过去。务必常备。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#d4af37)Nature's Compass$()（自然罗盘）$(br2)定位$(bold)群系$()。很多据点绑定特定群系：沙漠神殿在沙漠，海洋巨构在深海，Aquamirae 在极地冰海。$(br2)先导向对的环境，再用探险罗盘锁结构。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)小贴士$()$(br2)用 Xaero 世界地图给每个$(#d4af37)发现但没打完$()的据点打带文字标记，写明类型/危险/还差什么。$(br2)标记只能查看导航、不能传送，却是你一周旅程的待办清单。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二、据点谱系与危险评级$()$(br2)按「先撞见 → 越后越硬」排序。$(br2)$(li)$(#d4af37)Scaling Health$()：怪随进度变强$(br)$(li)$(#d4af37)Champions$()：普通怪升级成精英$(br2)来得越晚，怪越凶、掉落越肥。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)CTOV 村庄 / Towns and Towers$() 路过友好$(br2)各群系都有，村庄被重做得更大更有主题，并加塔楼、风车、市集。$(br2)$(#c0392b)留意$()：掠夺者扩展可能来袭；夜里 Champions 精英怪未必拦得住。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)村庄·掉落与玩法$()$(br2)这是补给中继站，不是战利品库：村民交易、农田补粮、铁匠零碎装备。$(br2)$(#c0392b)注意$()睡袋/吊床$(bold)不重置出生点$()，只有睡过的床才重置。$(br2)把村庄当远征驿站，标成「安全点」。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)点缀型小结构$() 需备战$(br2)Philip's Ruins、Structory、Moog's Voyager、墓园、地下小村等，数量多、分布广。$(br2)墓园夜里有亡灵；地下小村要防 $(#d4af37)Cave Dweller$() 贴脸。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)小结构·掉落与玩法$()$(br2)小而稳：零散箱子、装饰材料、偶有附魔书或小额绿宝石。$(br2)$(bold)别专门远征，但路过必进$()。$(br2)进半封闭遗迹前，在入口外插火把做记号——本包没有 /back。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)YUNG 系列$() 需备战→硬骨头$(br2)把原版结构整体重做，原版在哪它就在哪，只是大得多险得多：$(br2)$(li)丛林大地牢：刷怪要塞$(br)$(li)要塞：通末地，机关复杂$(br)$(li)废矿：纵横交错，暗处伏击"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)YUNG 系列·神殿与危险$()$(br2)$(li)沙漠/丛林神殿：陷阱密度高$(br)$(li)女巫屋、深海纪念碑（远征级）$(br2)$(#c0392b)共同特点$()：机关、陷阱、暗处刷怪，爱用绊线、压力板、隐藏刷怪笼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)YUNG·掉落与玩法$()$(br2)中上且稳定：附魔书、装备、绿宝石、稀有材料，要塞含末地传送门框架。$(br2)$(li)进门先看脚下墙面，Jade 帮你识别方块$(br)$(li)废矿插火把留记号$(br)$(li)值得专门安排半天，满补给带建材。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dungeon Crawl 等$() 硬骨头$(br2)$(li)Dungeon Crawl：地下程序化多层大地牢，入口不起眼$(br)$(li)Dungeons Plus：主题地牢$(br)$(li)Repurposed：把结构移植到更多群系，$(#c0392b)别因群系不对就松懈$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)多层地牢·玩法$()$(br2)越下层怪越密越强，易被围殴，Champions 会冒出光环硬怪。$(br2)$(li)层层递进、底层最肥，也是 Apotheosis 词缀装备早期来源$(br)$(li)逐层放记号，留垂直撤退通道$(br)$(li)不要贪深，血线压半且补给见底立刻撤。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)When Dungeons Arise + Seven Seas$() 硬骨头→远征级$(br2)探索主线之一，全是一眼难忘的大地标：山巅城堡、巨型树屋、地下蘑菇城，以及海上巨型战船舰队。$(br2)用探险罗盘搜它的结构类型定位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)海上巨构·危险与回报$()$(br2)结构巨大=怪多路长易迷路；大船有落水＋夜间海怪＋远离补给三重压力。$(br2)$(#d4af37)本包数一数二的探索回报$()：成套战利品、稀有装备、高词缀物、大量绿宝石。组队远征绝对划算。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)海上巨构·玩法$()$(br2)$(li)强烈建议组队，出发先 /tpa 汇合一起走$(br)$(li)攻海前在最近海岸建简易据点＋床当「物理的家」$(br)$(li)泡水里饱食度照样掉，带足食物$(br)$(li)边打边标已探区域，一次打不完就撤改天续。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)远征级据点$()$(br2)$(li)$(#c0392b)失落之城$()：整片废弃都市，战利品海量怪也成群$(br)$(li)$(#c0392b)Aquamirae$()：极地冰海沉没结构，冷暗水$(br)$(li)$(#c0392b)Deeper and Darker$()：监守者主场，潜行被破极易被秒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)远征级·玩法$()$(br2)还有各类高难塔楼与主题地牢，顶层底层常有精英守卫与精品掉落。$(br2)当作一周旅程的里程碑远征来规划，不要顺路硬闯。$(br2)$(#c0392b)🔴据点不是迷路时该扎进去的地方，而是你专门出征的目的地。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三、出发前·补给清单$()$(br2)$(li)食物：管饱带富余$(br)$(li)照明：大量火把灯笼，照亮防伏击$(br)$(li)建材一摞：封路堵刷怪笼搭桥留记号$(br)$(li)进硬据点前先在野外找回 Better Combat 连段手感$(br)$(li)带床并睡一次，把物理重生点前移到据点边。"
+    }
+  ]
+}

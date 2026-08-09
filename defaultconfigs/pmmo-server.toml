@@ -1,0 +1,47 @@
+# Project MMO (PMMO) —— 整合包补丁
+# =========================================================================================
+# 本文件做两件事：
+#   (A) 修复「灵敏(agility)」属性只增不减的失控增长；
+#   (B) 取消 PMMO 对“使用工具/装备/物品”的等级需求门槛 —— 让 PMMO 只负责【增幅】，不再【限制】。
+# 该文件是 PMMO 服务器配置“默认值”，仅对【新建世界】自动生效；已有存档需手动复制到
+#   <存档>/serverconfig/pmmo-server.toml 后重进世界。Forge 首次加载会把其余缺省项自动补全。
+
+# -----------------------------------------------------------------------------------------
+# (A)【现象】PMMO「灵敏(agility)」在奔跑/跳跃/移动时持续获得经验、等级只增不减；其 perk 又按等级
+#    叠加 minecraft:generic.movement_speed → 形成“移动→升级→更快→更多经验”的滚雪球（游泳 swimming 同理）。
+#    【修复】用 PMMO 自带、经 DOUBLE_CODEC 校验的 [Levels.Skill Modifiers]，把 agility/swimming 的
+#    XP 倍率设为 0.0（乘法修正，任何来源相关经验 ×0 = 不再增长）。其余技能完全不受影响。
+#    【风险/可逆】agility/swimming 将停留 1 级；想恢复温和成长把 0.0 改 0.1 即可（勿与 Global Modifier 并用）。
+[Levels."Skill Modifiers"]
+	agility = 0.0
+	swimming = 0.0
+
+# -----------------------------------------------------------------------------------------
+# (B)【为什么】经反编译核实：PMMO 的 buildRequirements 对【每一种】行为需求(ReqType)的
+#    “<类型> Req Enabled” 开关【默认全部为 true】，并由 AutoValues 按材质等级自动给物品安上
+#    “使用需求”。于是高级镐/盔甲/武器等会因技能等级不足而【无法使用】——这正是“限制不能使用工具”的来源。
+#    （更正：本文件旧版注释曾误称需求默认关闭，实际默认开启。）
+#
+# 【改了什么】把所有 ReqType 的 “Req Enabled” 主开关设为 false：任何“使用限制”一律不再生效，
+#    工具/武器/护甲/方块/物品【永远可用】。PMMO 的增益(perk/bonus，即“增幅”)由 PerksConfig/bonuses
+#    另行控制，【不受影响、照常生效】—— 即“只能够增幅，不再限制”。
+#
+# 【新引入的风险（供审计）】
+#    - 移除了 PMMO 的“技能门槛”玩法（这正是本次需求）；进度感更多来自任务线与探索而非装备锁。
+#    - 增益侧保留：随技能升级仍获得挖掘速度/伤害等 buff（agility/swimming 因(A)停在 1 级，加成≈0）。
+#    - 仅覆盖这些主开关；其余 Requirements 缺省项由 Forge 自动补全。
+[Requirements]
+	"WEAR Req Enabled" = false
+	"TOOL Req Enabled" = false
+	"WEAPON Req Enabled" = false
+	"USE Req Enabled" = false
+	"PLACE Req Enabled" = false
+	"BREAK Req Enabled" = false
+	"USE_ENCHANTMENT Req Enabled" = false
+	"INTERACT Req Enabled" = false
+	"ENTITY_INTERACT Req Enabled" = false
+	"KILL Req Enabled" = false
+	"TRAVEL Req Enabled" = false
+	"RIDE Req Enabled" = false
+	"TAME Req Enabled" = false
+	"BREED Req Enabled" = false

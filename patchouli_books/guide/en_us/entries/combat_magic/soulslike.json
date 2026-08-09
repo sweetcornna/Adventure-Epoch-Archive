@@ -1,0 +1,32 @@
+{
+  "name": "魂系武器与祭坛",
+  "icon": "minecraft:soul_lantern",
+  "category": "patchouli:combat_magic",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)魂系武器与祭坛$()$(br2)本轮新增 Marium's Soulslike Weaponry。它不是脚本自造武器，而是一套完整模组内容：魂系武器、枪械/弓、护甲、姿态、出血、狂乱、Boss祭坛与专属结构。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)与 Better Combat$()$(br2)魂系武器默认按 Better Combat 的连段系统挥舞。重武器硬直明显，别狂点；看前摇、抓硬直、打了就撤。$(br2)主动技多在主手触发，避免与副手重武器限制冲突。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三种资源感$()$(br2)$(li)姿态/Poise：打崩敌人的架势。$(li)出血/Bleed：持续累积后爆发伤害。$(li)狂乱/Frenzy：高风险高压迫的状态系玩法。$(br2)这些不是“越多越好”，而是按敌人类型选择武器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)祭坛Boss$()$(br2)黑石基座与旧月祭坛可召唤混沌君主、腐朽之王、陨落之像、归来骑士等。它们不靠自然刷怪堆在世界里，性能负担低，也适合第八章终末试炼逐个点名挑战。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)安全设置$()$(br2)本包保留魂武内容与召唤Boss，但关闭Boss破方块以保护基地；自然强怪加入距离/密度刷怪门控：近处仍会遭遇，远处不会无意义堆积吃tick。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)如何开始$()$(br2)先用 JEI 搜 soulsweapons，查看 Moonlight、Dawnbreaker、Leviathan Axe、Mjölnir、Draupnir Spear 等配方与掉落来源。再读“武器谱系总览”和第八章任务链。"
+    }
+  ]
+}

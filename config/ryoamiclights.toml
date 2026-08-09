@@ -1,0 +1,92 @@
+
+[light_sources]
+	entities = true
+	self = true
+	block_entities = true
+	water_sensitive_check = true
+
+	[light_sources.settings]
+
+		[light_sources.settings.entities]
+
+			[light_sources.settings.entities.minecraft]
+				player = true
+				villager = true
+				cat = true
+				iron_golem = true
+				glow_squid = true
+				creeper = true
+				spider = true
+				skeleton = true
+				tnt_minecart = true
+				item = true
+				zombie = true
+				enderman = true
+				firework_rocket = true
+				bat = true
+				chest_minecart = true
+				squid = true
+
+			[light_sources.settings.entities.artifacts]
+				mimic = true
+
+			[light_sources.settings.entities.born_in_chaos_v1]
+				corpse_fish = true
+				dark_vortex = true
+				baby_skeleton = true
+				fallen_chaos_knight = true
+				decaying_zombie = true
+				skeleton_demoman = true
+				bonescaller = true
+				door_knight = true
+				corpse_fly = true
+				restless_spirit = true
+				baby_spider = true
+				zombie_clown = true
+				dread_hound = true
+
+			[light_sources.settings.entities.alexsmobs]
+				blue_jay = true
+
+			[light_sources.settings.entities.sullysmod]
+				lanternfish = true
+				mauled = true
+				bouldering_zombie = true
+
+			[light_sources.settings.entities.quark]
+				toretoise = true
+				stoneling = true
+
+			[light_sources.settings.entities.irons_spellbooks]
+				necromancer = true
+
+			[light_sources.settings.entities.naturalist]
+				finch = true
+
+			[light_sources.settings.entities.graveyard]
+				skeleton_creeper = true
+
+			[light_sources.settings.entities.mowziesmobs]
+				grottol = true
+
+			[light_sources.settings.entities.whisperwoods]
+				zotzpyre = true
+
+			[light_sources.settings.entities.wan_ancient_beasts]
+				toxlacanth = true
+
+			[light_sources.settings.entities.guardvillagers]
+				guard = true
+
+			[light_sources.settings.entities.aquaculture]
+				smallmouth_bass = true
+				gar = true
+				perch = true
+				bluegill = true
+				carp = true
+				minnow = true
+				brown_trout = true
+
+			[light_sources.settings.entities.caverns_and_chasms]
+				rat = true
+

@@ -1,0 +1,84 @@
+{
+  "name": "位面之门",
+  "icon": "minecraft:ender_pearl",
+  "category": "patchouli:world",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "夜风掠过篝火，远方天际线裂开几道微光——那是别的世界在招手。$(br2)屠过凋零与末影龙（第四章）之后，真正的远征才开始。$(#d4af37)位面之门$()是你的总图：每扇门怎么开、门后藏着什么。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这一路没有回城卷轴，没有传送锚——只有你、队友，和救命的 /tpa。$(br2)$(bold)铁律一·没有快速旅行$()：入口都是实体结构/方块，必须$(#d4af37)亲自走到、亲手激活$()，离开要原路返回。进门前先做好标记。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Xaero 地图只能标点查看，$(#c0392b)不能点击传送$()，但能帮你记住门的位置。$(br2)$(bold)铁律二·入口即归途$()：在落地点用睡袋、箱子、火把围个小前哨。keepInventory 保住背包，但回程不手软。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)铁律三·结伴而行$()：维度切换不算作弊。队友 /tpa（对方 /tpaccept）是唯一的召唤支援。一人探路、一人守门。$(br2)$(bold)铁律四·别指望瞬移$()：Iron's 法书的瞬移与回城$(#c0392b)已被禁用$()。位移靠双脚、马匹、滑翔和前哨。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)一·暮色森林$()（第五章主轴）$(br2)第五章真正的起点（黄昏入口）。永远黄昏、林冠遮天的童话维度，$(#d4af37)推进式 Boss 门槛$()最清晰——打掉一个 Boss 才解锁下一区域。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)挖传送门池$()$(br2)$(li)挖 2×2 或更大水池，四周用花草环绕，选开阔林地。$(br)$(li)向池里右键投一颗钻石，雷响闪光后水面化作幽蓝门。$(br)$(li)若只咚一声，多是花草不够或太封闭，换处重挖。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "跳进幽蓝水面即坠入暮色。$(#d4af37)这口池就是归途门$()，记住位置，回程跳回同一口。$(br2)$(#d4af37)小贴士$()：开门前备火把和睡袋。暮色永远昏暗，落地先照明认路。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)暮色路线$()$(br2)娜迦庭院 → 巫妖塔 → 铁木装备，是任务书第五章主线。后续九头蛇、幻影骑士、暮色恶魂、雪之女王等可继续深入。$(br2)Boss 有前置锁，跳链硬闯会被机制惩罚。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)二·深暗彼端 Deeper and Darker$()（深暗彼端，提交回响碎片×3）$(br2)先到主世界深暗之域远古城市收集回响碎片，多带羊毛、雪球、方块和夜视。$(br2)任务目标是$(#d4af37)准备与侦察$()，不是和 Warden 拼数值。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)极危预警$()：别触发幽匿尖啸体，连续尖啸会召唤 Warden。潜行移动、远离尖啸体、必要时封住声源。Otherside 入口材料以 JEI 搜 deeper / echo 为准。合金全装、顶级附魔、信标增益到位再深入。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)三·幽暗之地 Undergarden$()（幽暗之地支线）$(br2)发光菌海下的地下国度，任务书要求进入 undergarden:undergarden 并带回 Cloggrum 锭。它适合暮色后作为第二条维度远征线。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(#c0392b)别凭记忆套数字$()——打开 JEI 搜 undergarden 查当前版本框体与专属点燃物（非普通打火石）。落地后先标门、铺光、搭桥；这里是立体洞窟，迷路和坠落比单只怪更危险。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)幽暗产出与威胁$()$(br2)产出 Cloggrum、Froststeel、Utherium、Regalium 等金属宝石、发光蘑菇与木材。原生怪 Rotspawn、Gloomper、Stoneling 及深处精英会在阴影中施压。带方块补退路，入口前哨必须建。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)四·蜂巢维度 Bumblezone$()（蜂巢维度支线）$(br2)蜂蜜、蜂蜡、蜂群和迷宫组成的蜂巢世界。任务书会要求进入 the_bumblezone:the_bumblezone，并带回蜂巢、蜂蜜瓶等基础物资。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "进入方式与蜂巢/蜂箱相关，具体交互请用 JEI 和模组提示确认。$(br2)这里不是刷怪场。尊重蜂群，带高饱和食物、方块、空瓶和储物空间；蜂蜜资源适合补给、建材和收藏。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)五·蔚蓝双界 Blue Skies$()（蔚蓝双界支线）$(br2)Everbright 与 Everdawn 是相互映照的双天空维度。任务书会要求分别踏入 blue_skies:everbright 与 blue_skies:everdawn，并带回 Charoite 作为双界采样。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)石框 + 书，而非火$()$(br2)用专属石砖搭门框，再用对应激活之书右键开启。具体哪本书、通往哪境，$(#d4af37)以 JEI 为准$()。高空维度最怕坠落：慢落药水、方块、滑翔法术都能救命。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)蔚蓝产出与威胁$()$(br2)有专属 Boss、方尖塔地牢、Horizonite、Ventium、Charoite 等资源。别贪视距和光影，先保证 FPS 稳定；远征前规划垂直退路，入口周围建出能站稳的前哨平台。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)维度性能守则$()$(br2)新维度会触发世界生成。常驻服可用 Chunky 分批预生成常去范围；单机不要把 Voxy/C2ME 线程数、渲染距离和模拟距离乱抬。先让 TPS 稳 20、FPS 稳，再谈截图好看。"
+    }
+  ]
+}

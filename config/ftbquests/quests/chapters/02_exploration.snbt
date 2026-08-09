@@ -1,0 +1,269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_exploration"
+	group: "1A0000000000AAA1"
+	id: "C200000000000001"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C200000000000101"
+			title: "启程"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "naturescompass:naturescompass" }
+			subtitle: "寻找群系的罗盘"
+			description: [
+				"本整合包加入了大量群系 mod：Biomes O' Plenty、Oh The Biomes We've Gone、Regions Unexplored、Terralith 等。"
+				""
+				"制作 Nature's Compass 来定位远方的群系——但它只能指引方向，不会替你赶路。"
+			]
+			tasks: [{ id: "C200000000000102", type: "item", item: { id: "naturescompass:naturescompass", count: 1 } }]
+			rewards: [
+				{ id: "C200000000000103", type: "item", item: { id: "minecraft:cooked_beef", count: 8 } }
+				{ id: "C200000000000104", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C200000000000201"
+			title: "结构猎手的罗盘"
+			x: 2.0d
+			y: 0.0d
+			icon: { id: "explorerscompass:explorerscompass" }
+			subtitle: "定位人造结构"
+			description: [
+				"Explorer's Compass 能帮你找到村庄、神殿、地牢等结构。"
+				""
+				"配合 When Dungeons Arise、YUNG's Better Dungeons 等 mod，世界中遍布值得探索的地点。"
+			]
+			dependencies: ["C200000000000101"]
+			tasks: [{ id: "C200000000000202", type: "item", item: { id: "explorerscompass:explorerscompass", count: 1 } }]
+			rewards: [
+				{ id: "C200000000000203", type: "item", item: { id: "minecraft:bread", count: 8 } }
+				{ id: "C200000000000204", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C200000000000301"
+			title: "村落造访"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "minecraft:emerald" }
+			subtitle: "与村民交易"
+			description: [
+				"ChoiceTheorem's Overhauled Village 与 Towns and Towers 重塑了村庄。"
+				""
+				"找到一座村庄并通过交易获得绿宝石。Guard Villagers 让村庄更具防御力。"
+			]
+			dependencies: ["C200000000000201"]
+			tasks: [{ id: "C200000000000302", type: "item", item: { id: "minecraft:emerald", count: 3 } }]
+			rewards: [
+				{ id: "C200000000000303", type: "item", item: { id: "minecraft:emerald", count: 2 } }
+				{ id: "C200000000000304", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C200000000000401"
+			title: "海钓人生"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "aquaculture:iron_fishing_rod" }
+			subtitle: "钓上一条鱼"
+			description: [
+				"Aquaculture 2 极大丰富了钓鱼内容。"
+				""
+				"制作一根钓竿，钓起你的第一条鱼，钓鱼也是稳定的食物来源。"
+			]
+			dependencies: ["C200000000000201"]
+			tasks: [{ id: "C200000000000402", type: "item", item: { id: "aquaculture:iron_fishing_rod", count: 1 } }]
+			rewards: [
+				{ id: "C200000000000403", type: "item", item: { id: "minecraft:cooked_cod", count: 6 } }
+				{ id: "C200000000000404", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C200000000000501"
+			title: "群系猎奇"
+			x: 6.0d
+			y: -1.0d
+			icon: { id: "minecraft:sweet_berries" }
+			subtitle: "采集异域作物"
+			description: [
+				"不同群系蕴藏独特的资源。"
+				""
+				"采集甜浆果与可可豆，体验世界的多样性。"
+			]
+			dependencies: ["C200000000000301"]
+			tasks: [
+				{ id: "C200000000000502", type: "item", item: { id: "minecraft:sweet_berries", count: 4 } }
+				{ id: "C200000000000503", type: "item", item: { id: "minecraft:cocoa_beans", count: 4 } }
+			]
+			rewards: [
+				{ id: "C200000000000504", type: "item", item: { id: "minecraft:golden_carrot", count: 4 } }
+				{ id: "C200000000000505", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C200000000000601"
+			title: "博物学家"
+			x: 6.0d
+			y: 1.0d
+			icon: { id: "minecraft:wheat" }
+			subtitle: "结识野外生灵"
+			description: [
+				"Naturalist 与 Alex's Mobs 为世界注入大量生物。"
+				""
+				"用小麦繁殖牛或羊，积累可持续的资源。"
+			]
+			dependencies: ["C200000000000401"]
+			tasks: [{ id: "C200000000000602", type: "item", item: { id: "minecraft:leather", count: 3 } }]
+			rewards: [
+				{ id: "C200000000000603", type: "item", item: { id: "minecraft:cooked_mutton", count: 6 } }
+				{ id: "C200000000000604", type: "xp", xp: 10 }
+			]
+		}
+		{
+			id: "C200000000000701"
+			title: "矿洞勘探"
+			x: 8.0d
+			y: -1.0d
+			icon: { id: "minecraft:diamond" }
+			subtitle: "挖到钻石"
+			description: [
+				"深入洞穴寻找钻石，它是高级装备与附魔台强化的关键。"
+			]
+			dependencies: ["C200000000000501"]
+			tasks: [{ id: "C200000000000702", type: "item", item: { id: "minecraft:diamond", count: 3 } }]
+			rewards: [
+				{ id: "C200000000000703", type: "item", item: { id: "minecraft:diamond", count: 2 } }
+				{ id: "C200000000000704", type: "xp", xp: 30 }
+			]
+		}
+		{
+			id: "C200000000000801"
+			title: "塔楼登顶"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:spyglass" }
+			subtitle: "探索一座野外塔楼"
+			description: [
+				"Towers of the Wild 在世界各处竖起瞭望塔。"
+				""
+				"制作望远镜，登上一座塔楼俯瞰大地（但别指望它告诉你坐标）。"
+			]
+			dependencies: ["C200000000000601"]
+			tasks: [{ id: "C200000000000802", type: "item", item: { id: "minecraft:spyglass", count: 1 } }]
+			rewards: [
+				{ id: "C200000000000803", type: "item", item: { id: "minecraft:arrow", count: 32 } }
+				{ id: "C200000000000804", type: "xp", xp: 20 }
+			]
+		}
+		{
+			id: "C200000000000901"
+			title: "下界之门"
+			x: 10.0d
+			y: -1.0d
+			icon: { id: "minecraft:obsidian" }
+			subtitle: "前往下界"
+			description: [
+				"Incendium 重塑了下界，使其更加危险而富饶。"
+				""
+				"建造下界传送门并踏入其中。注意：这是维度切换，不是快速旅行。"
+			]
+			dependencies: ["C200000000000701"]
+			tasks: [{ id: "C200000000000902", type: "dimension", dimension: "minecraft:the_nether" }]
+			rewards: [
+				{ id: "C200000000000903", type: "item", item: { id: "minecraft:cooked_porkchop", count: 8 } }
+				{ id: "C200000000000904", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C200000000000A01"
+			title: "下界掠夺"
+			x: 12.0d
+			y: -1.0d
+			icon: { id: "minecraft:blaze_rod" }
+			subtitle: "击败烈焰人"
+			description: [
+				"YUNG's Better Nether Fortresses 重塑了下界要塞。"
+				""
+				"猎杀烈焰人取得烈焰棒，它是酿造与通往末地的关键。"
+			]
+			dependencies: ["C200000000000901"]
+			tasks: [{ id: "C200000000000A02", type: "item", item: { id: "minecraft:blaze_rod", count: 2 } }]
+			rewards: [
+				{ id: "C200000000000A03", type: "item", item: { id: "minecraft:golden_apple", count: 1 } }
+				{ id: "C200000000000A04", type: "xp", xp: 40 }
+			]
+		}
+		{
+			id: "C200000000000B01"
+			title: "探索者的足迹"
+			x: 12.0d
+			y: 1.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:filled_map" }
+			subtitle: "成为合格的旅人"
+			description: [
+				"你已经走过了群系、村庄与下界。"
+				""
+				"世界仍有无数地牢等待开启——磨利你的剑，下一站是危机四伏的地下迷宫。"
+			]
+			dependencies: ["C200000000000801", "C200000000000A01"]
+			tasks: [{ id: "C200000000000B02", type: "checkmark" }]
+			rewards: [
+				{ id: "C200000000000B03", type: "item", item: { id: "minecraft:diamond", count: 2 } }
+				{ id: "C200000000000B04", type: "xp", xp: 50 }
+			]
+		}
+
+			{
+				id: "C200000000000C01"
+				title: "远征营地"
+				x: 10.0d
+				y: 2.5d
+				icon: { id: "minecraft:campfire" }
+				subtitle: "把前哨带到远方"
+				description: [
+					"本包没有 /home、/back 或传送锚，远行不是点一下地图就结束。"
+					""
+					"在远离主基地的路线上准备营火、箱子与火把，建立可以补给、集合、标记路线的小前哨。"
+				]
+				dependencies: ["C200000000000801"]
+				tasks: [
+					{ id: "C200000000000C02", type: "item", item: { id: "minecraft:campfire", count: 1 } }
+					{ id: "C200000000000C03", type: "item", item: { id: "minecraft:chest", count: 2 } }
+					{ id: "C200000000000C04", type: "item", item: { id: "minecraft:torch", count: 32 } }
+				]
+				rewards: [
+					{ id: "C200000000000C05", type: "item", item: { id: "minecraft:bread", count: 12 } }
+					{ id: "C200000000000C06", type: "xp", xp: 30 }
+				]
+			}
+			{
+				id: "C200000000000D01"
+				title: "地貌采样"
+				x: 12.0d
+				y: 2.5d
+				icon: { id: "minecraft:flower_pot" }
+				subtitle: "把群系记忆带回家"
+				description: [
+					"Biomes O Plenty、Regions Unexplored 与 Terralith 让每片地貌都有自己的颜色。"
+					""
+					"采集不同环境中的植物与建材，给基地留下一面真正属于旅人的样本墙。"
+				]
+				dependencies: ["C200000000000501", "C200000000000C01"]
+				tasks: [
+					{ id: "C200000000000D02", type: "item", item: { id: "minecraft:cactus", count: 4 } }
+					{ id: "C200000000000D03", type: "item", item: { id: "minecraft:moss_block", count: 4 } }
+					{ id: "C200000000000D04", type: "item", item: { id: "minecraft:clay_ball", count: 16 } }
+				]
+				rewards: [
+					{ id: "C200000000000D05", type: "item", item: { id: "minecraft:flower_pot", count: 4 } }
+					{ id: "C200000000000D06", type: "xp", xp: 30 }
+				]
+			}
+	]
+}

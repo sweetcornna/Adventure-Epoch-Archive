@@ -1,0 +1,285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "08_trials"
+	group: "1A0000000000AAA1"
+	id: "C800000000000001"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "C800000000000101"
+			title: "终末的回响"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:nether_star" }
+			subtitle: "七章之后，真正的试炼才刚刚开始"
+			description: [
+				"你已完成探险纪元的全部主线，但世界深处仍盘踞着最凶险的强敌。"
+				""
+				"终末试炼是一条可选的挑战链——把整合包里最强的Boss串成一场终极考验。"
+				""
+				"推荐战力（非强制，门槛已关闭）：满磨砺的下界合金装、Apotheosis 史诗级词缀与宝石、至少一件 Relic 圣物，以及一把上手的魂系武器（Marium's Soulslike Weaponry）。"
+				""
+				"死亡不掉落，但回程漫长——用 /tpa 集结队友，结伴而行。"
+			]
+			tasks: [{ id: "C800000000000102", type: "checkmark" }]
+			rewards: [
+				{ id: "C800000000000103", type: "item", item: { id: "minecraft:golden_apple", count: 4 } }
+				{ id: "C800000000000104", type: "xp", xp: 80 }
+			]
+		}
+		{
+			id: "C800000000000201"
+			title: "魂武初鸣"
+			x: 2.0d
+			y: 0.0d
+			icon: { id: "minecraft:soul_lantern" }
+			subtitle: "击杀3只入侵的湮没者"
+			description: [
+				"Marium's Soulslike Weaponry 在夜里放出「入侵的湮没者」（Invading Forlorn）。"
+				""
+				"用一把魂系武器迎战它们，熟悉姿态、出血与狂乱的节奏——魂武讲究「打了就撤」，而非站桩硬拼。"
+			]
+			dependencies: ["C800000000000101"]
+			tasks: [{ id: "C800000000000202", type: "kill", entity: "soulsweapons:evil_forlorn", value: 3L }]
+			rewards: [
+				{ id: "C800000000000203", type: "item", item: { id: "minecraft:diamond", count: 6 } }
+				{ id: "C800000000000204", type: "xp", xp: 60 }
+			]
+		}
+		{
+			id: "C800000000000301"
+			title: "烈焰之冠·伊格尼斯"
+			x: 4.0d
+			y: -1.0d
+			icon: { id: "minecraft:fire_charge" }
+			subtitle: "真正击杀伊格尼斯"
+			description: [
+				"第七章你只是踏遍了烈焰要塞——这一次，直面 Cataclysm 的伊格尼斯本体。"
+				""
+				"它盘踞在下界要塞深处的熔岩之上，火焰抗性药水与远程手段是关键。"
+			]
+			dependencies: ["C800000000000201"]
+			tasks: [{ id: "C800000000000302", type: "kill", entity: "cataclysm:ignis", value: 1L }]
+			rewards: [
+				{ id: "C800000000000303", type: "item", item: { id: "minecraft:gold_block", count: 4 } }
+				{ id: "C800000000000304", type: "xp", xp: 120 }
+			]
+		}
+		{
+			id: "C800000000000401"
+			title: "钢铁梦魇·下界畸体"
+			x: 6.0d
+			y: -1.0d
+			icon: { id: "minecraft:netherite_scrap" }
+			subtitle: "击杀下界合金畸体"
+			description: [
+				"Cataclysm 的下界合金畸体（Netherite Monstrosity）是一头横冲直撞的钢铁巨兽。"
+				""
+				"它会震碎地形、抓取猎物——拉开距离，伺机而动。"
+			]
+			dependencies: ["C800000000000301"]
+			tasks: [{ id: "C800000000000402", type: "kill", entity: "cataclysm:netherite_monstrosity", value: 1L }]
+			rewards: [
+				{ id: "C800000000000403", type: "item", item: { id: "minecraft:netherite_scrap", count: 2 } }
+				{ id: "C800000000000404", type: "xp", xp: 140 }
+			]
+		}
+		{
+			id: "C800000000000501"
+			title: "暮色之王·巫妖"
+			x: 4.0d
+			y: 1.0d
+			icon: { id: "minecraft:skeleton_skull" }
+			subtitle: "击败暮色森林的巫妖"
+			description: [
+				"暮色森林的巫妖塔中，巫妖（Lich）操控着无尽的亡灵与魔法弹幕。"
+				""
+				"先清掉它的护盾召唤物，再反弹它的法球——经典的暮色硬仗。"
+			]
+			dependencies: ["C800000000000201"]
+			tasks: [{ id: "C800000000000502", type: "kill", entity: "twilightforest:lich", value: 1L }]
+			rewards: [
+				{ id: "C800000000000503", type: "item", item: { id: "minecraft:experience_bottle", count: 16 } }
+				{ id: "C800000000000504", type: "xp", xp: 100 }
+			]
+		}
+		{
+			id: "C800000000000601"
+			title: "突变体狩猎"
+			x: 6.0d
+			y: 1.0d
+			icon: { id: "minecraft:zombie_head" }
+			subtitle: "击杀突变僵尸"
+			description: [
+				"Mutant Monsters 的突变僵尸（Mutant Zombie）拥有恐怖的血量与范围震击。"
+				""
+				"被它击倒在地时会被连续践踏——保持机动，别被逼到墙角。"
+			]
+			dependencies: ["C800000000000201"]
+			tasks: [{ id: "C800000000000602", type: "kill", entity: "mutantmonsters:mutant_zombie", value: 1L }]
+			rewards: [
+				{ id: "C800000000000603", type: "item", item: { id: "minecraft:diamond_block", count: 1 } }
+				{ id: "C800000000000604", type: "xp", xp: 100 }
+			]
+		}
+		{
+			id: "C800000000000701"
+			title: "召唤·混沌君主"
+			x: 8.0d
+			y: -1.0d
+			icon: { id: "minecraft:end_crystal" }
+			subtitle: "召唤并击败混沌君主"
+			description: [
+				"Marium's Soulslike Weaponry 的混沌君主（Monarch of Chaos）需要在黑石基座上以「无常碎片」召唤。"
+				""
+				"它会释放混沌法球与骷髅风暴——这是魂武体系的中段大Boss。手册「魂武流派」一节有完整召唤步骤。"
+			]
+			dependencies: ["C800000000000301", "C800000000000501"]
+			tasks: [{ id: "C800000000000702", type: "kill", entity: "soulsweapons:chaos_monarch", value: 1L }]
+			rewards: [
+				{ id: "C800000000000703", type: "item", item: { id: "minecraft:diamond_block", count: 3 } }
+				{ id: "C800000000000704", type: "xp", xp: 150 }
+			]
+		}
+		{
+			id: "C800000000000801"
+			title: "月影·陨落之像"
+			x: 8.0d
+			y: 1.0d
+			icon: { id: "minecraft:diamond_sword" }
+			subtitle: "击败陨落之像"
+			description: [
+				"陨落之像（Fallen Icon）是魂武体系的月光主题Boss，第二阶段会化为「月光先驱」。"
+				""
+				"它的月光波与冲刺极具压迫力——抓住攻击后摇反击。"
+			]
+			dependencies: ["C800000000000601"]
+			tasks: [{ id: "C800000000000802", type: "kill", entity: "soulsweapons:moonknight", value: 1L }]
+			rewards: [
+				{ id: "C800000000000803", type: "item", item: { id: "minecraft:netherite_ingot", count: 1 } }
+				{ id: "C800000000000804", type: "xp", xp: 160 }
+			]
+		}
+		{
+			id: "C800000000000901"
+			title: "腐朽之王"
+			x: 10.0d
+			y: 0.0d
+			icon: { id: "minecraft:wither_rose" }
+			subtitle: "击败腐朽之王"
+			description: [
+				"腐朽之王（The Decaying King）是魂武体系最深沉的诅咒化身。"
+				""
+				"它的诅咒会持续侵蚀你的生命——速战速决，或带足净化与回复手段。"
+			]
+			dependencies: ["C800000000000701", "C800000000000801"]
+			tasks: [{ id: "C800000000000902", type: "kill", entity: "soulsweapons:accursed_lord_boss", value: 1L }]
+			rewards: [
+				{ id: "C800000000000903", type: "item", item: { id: "minecraft:netherite_ingot", count: 2 } }
+				{ id: "C800000000000904", type: "xp", xp: 180 }
+			]
+		}
+		{
+			id: "C800000000000A01"
+			title: "守护者的终焉·末影守卫"
+			x: 12.0d
+			y: 0.0d
+			icon: { id: "minecraft:ender_eye" }
+			subtitle: "真正击杀末影守卫"
+			description: [
+				"终末试炼的压轴——Cataclysm 的末影守卫（Ender Guardian）。"
+				""
+				"第七章你只是收集了末影水晶，这一次要亲手终结它。它的子弹幕与传送会撕裂阵型，集结队友、用 /tpa 一同上阵。"
+			]
+			dependencies: ["C800000000000401", "C800000000000901"]
+			tasks: [{ id: "C800000000000A02", type: "kill", entity: "cataclysm:ender_guardian", value: 1L }]
+			rewards: [
+				{ id: "C800000000000A03", type: "item", item: { id: "minecraft:netherite_block", count: 1 } }
+				{ id: "C800000000000A04", type: "xp", xp: 200 }
+			]
+		}
+
+			{
+				id: "C800000000000C01"
+				title: "机关试炼·铁铸守卫"
+				x: 4.0d
+				y: 2.5d
+				icon: { id: "minecraft:iron_block" }
+				subtitle: "击败 Mowzie's Mobs 的铁铸守卫"
+				description: [
+					"Ferrous Wroughtnaut 不是血量木桩，而是吃背招的机制Boss。"
+					""
+					"观察它的重击后摇，从背后抓窗口输出。不要把它当普通精英怪硬换血。"
+				]
+				dependencies: ["C800000000000201"]
+				tasks: [{ id: "C800000000000C02", type: "kill", entity: "mowziesmobs:ferrous_wroughtnaut", value: 1L }]
+				rewards: [
+					{ id: "C800000000000C03", type: "item", item: { id: "minecraft:iron_block", count: 3 } }
+					{ id: "C800000000000C04", type: "xp", xp: 120 }
+				]
+			}
+			{
+				id: "C800000000000D01"
+				title: "寒眠巨兽"
+				x: 6.0d
+				y: 2.5d
+				icon: { id: "minecraft:blue_ice" }
+				subtitle: "击败冰霜巨兽 Frostmaw"
+				description: [
+					"雪原中的 Frostmaw 会用冰息和巨力惩罚贪刀。"
+					""
+					"带上抗性、远程手段与高饱和料理，在开阔地处理它的起身与冰冻窗口。"
+				]
+				dependencies: ["C800000000000C01"]
+				tasks: [{ id: "C800000000000D02", type: "kill", entity: "mowziesmobs:frostmaw", value: 1L }]
+				rewards: [
+					{ id: "C800000000000D03", type: "item", item: { id: "minecraft:blue_ice", count: 8 } }
+					{ id: "C800000000000D04", type: "xp", xp: 140 }
+				]
+			}
+			{
+				id: "C800000000000E01"
+				title: "烈日之鸟"
+				x: 8.0d
+				y: 2.5d
+				icon: { id: "minecraft:sunflower" }
+				subtitle: "挑战 Umvuthi, the Sunbird"
+				description: [
+					"Umvuthi 是节奏、召唤和弹幕的综合考题。"
+					""
+					"这条支线不锁主线结局，但能检验你是否真的掌握了团队分工、补给和机制处理。"
+				]
+				dependencies: ["C800000000000D01"]
+				tasks: [{ id: "C800000000000E02", type: "kill", entity: "mowziesmobs:umvuthi", value: 1L }]
+				rewards: [
+					{ id: "C800000000000E03", type: "item", item: { id: "minecraft:gold_block", count: 6 } }
+					{ id: "C800000000000E04", type: "xp", xp: 180 }
+				]
+			}
+		{
+			id: "C800000000000B01"
+			title: "终末试炼·达成"
+			x: 14.0d
+			y: 0.0d
+			shape: "hexagon"
+			icon: { id: "minecraft:totem_of_undying" }
+			subtitle: "你已是这片大地的传说"
+			description: [
+				"恭喜你与队友征服了终末试炼——整合包里最强的一批Boss，都已倒在你脚下。"
+				""
+				"但探险纪元从不真正落幕：处女地仍在远方延展，魂武仍可继续锻造，更深的词缀与圣物仍待挖掘。"
+				""
+				"靠双脚丈量这个世界吧，冒险者。"
+			]
+			dependencies: ["C800000000000A01"]
+			tasks: [{ id: "C800000000000B02", type: "checkmark" }]
+			rewards: [
+				{ id: "C800000000000B03", type: "item", item: { id: "minecraft:netherite_block", count: 2 } }
+				{ id: "C800000000000B04", type: "xp", xp: 300 }
+			]
+		}
+	]
+}
