@@ -1,7 +1,7 @@
 {
   "threadCount": {
     "bootstrap": 1,
-    "main": 6
+    "main": 10
   },
   "threadPriority": {
     "game": 5,

@@ -19,7 +19,7 @@
 				spider = true
 				skeleton = true
 				tnt_minecart = true
-				item = true
+				item = false
 				zombie = true
 				enderman = true
 				firework_rocket = true
